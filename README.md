@@ -1,8 +1,8 @@
-# Genealogy-conditioned plant–model mismatch estimation for part-level quality release
+# Genealogy-conditioned soft-sensor mismatch estimation for quality release
 
 Code, pre-specified study protocols and per-run outputs for the manuscript
 
-> *Genealogy-conditioned estimation of plant–model mismatch for part-level quality release under delayed metrology*
+> *Genealogy-conditioned estimation of soft-sensor mismatch for quality release under delayed metrology in semiconductor, pharmaceutical and forming processes*
 > (submitted to the *Journal of Process Control*).
 
 | Part of the paper | Code | Outputs |
