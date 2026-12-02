@@ -264,8 +264,8 @@ def F4():
            "Contextual KF": dict(color=ACC, ls="-"), "Full backfeeding (ours)": dict(color=VER, ls="-")}
     lab = {"Static twin": "static twin", "Global KF": "global offset KF", "Contextual KF": "contextual KF",
            "Full backfeeding (ours)": "with unguarded RO refresh"}
-    fig = plt.figure(figsize=(W2, 98 * MM))
-    l0, cw, gap = 0.058, 0.262, 0.067
+    fig = plt.figure(figsize=(W2, 88 * MM))
+    l0, cw, gap = 0.058, 0.255, 0.078
     rows = (0.585, 0.09); hgt = 0.315
     axs = [fig.add_axes([l0 + c * (cw + gap), y0, cw, hgt]) for y0 in rows for c in range(3)]
     for p, ax in zip("abcd", axs[:4]):

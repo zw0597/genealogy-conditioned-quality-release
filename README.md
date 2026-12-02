@@ -2,7 +2,7 @@
 
 Code, pre-specified study protocols and per-run outputs for the manuscript
 
-> *Genealogy-conditioned estimation of soft-sensor mismatch for quality release under delayed metrology in semiconductor, pharmaceutical and forming processes*
+> *Kalman filtering of lot- and tool-dependent plant–model mismatch for conformally calibrated quality release under delayed metrology*
 > (submitted to the *Journal of Process Control*).
 
 | Part of the paper | Code | Outputs |
