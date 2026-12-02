@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\caption{Semi-synthetic persistence test on the CMP record (fifteenth protocol): an entity whose instances last $n_e$ consecutive wafers adds an i.i.d.\ normal effect (s.d.\ equal to the pilot RO residual s.d.) to the measured MRR; 10 effect draws $\times$ 5 gauge seeds, 20\% gauged with delay $D=10$; the entity is part of the context of the filter and of RLS. $\rho_m(n_e-D)$: expected measurements per instance before it ends. Costs per wafer; differences with 95\% paired intervals (wins).}\label{tab:cmpsynth}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}rrrrrll@{}}
+\toprule
+$n_e$ & $\rho_m(n_e-D)$ & $J$ calibration only & $J$ RLS+var & $J$ filter & Filter $-$ calibration only & Filter $-$ RLS+var \\
+\midrule
+12 & 0.4 & 1.018 & 0.867 & 0.871 & $-$0.147 [$-$0.181, $-$0.113] (44/50) & $+$0.005 [$-$0.005, $+$0.014] (22/50) \\
+50 & 8.0 & 0.924 & 0.665 & 0.681 & $-$0.243 [$-$0.297, $-$0.190] (47/50) & $+$0.016 [$+$0.006, $+$0.026] (18/50) \\
+200 & 38.0 & 1.258 & 0.954 & 1.003 & $-$0.255 [$-$0.296, $-$0.214] (48/50) & $+$0.049 [$+$0.037, $+$0.062] (6/50) \\
+800 & 158.0 & 0.981 & 0.768 & 0.781 & $-$0.200 [$-$0.268, $-$0.132] (43/50) & $+$0.014 [$+$0.003, $+$0.025] (24/50) \\
+\bottomrule
+\end{tabular}}
+\end{table}

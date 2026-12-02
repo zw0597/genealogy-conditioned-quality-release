@@ -1,0 +1,43 @@
+\begin{table*}[!t]
+\centering
+\caption{Discrepancy filter against industrial and same-design baselines on fresh seeds (200 HF training runs, VoI-R+, $b=5\%$, no refresh). Threaded EWMA: global plus tool, lot, lathe and lubricant offsets; ridge effects model: intercept, common wear slope and entity indicators; same-design ridge and RLS: exactly the regressors of the filter, refitted every 200 residuals (ridge) or updated recursively with exponential forgetting (RLS); with predictive variance: the variance of their correction is added to the RO interval. Global KF: Kalman filter (KF) with global drift states only; contextual KF: the genealogy-conditioned filter without separating plant--HF and HF--RO errors. All baselines were tuned by predictive likelihood on seeds 11--14. FA summed over seeds; miscoverage of the RO calibrator (target 2.5\%); wins: seeds on which the decomposed filter is cheaper; last column: its cost minus that of the baseline with 95\% paired interval and relative change.}\label{tab:baselines}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrcl@{}}
+\toprule
+Correction & $J$ & Hold (\%) & FA & Miscov.\ (\%) & Wins & Filter $-$ baseline \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Released testbed plant, seeds 101--120}} \\
+Adaptive calibration only & 0.592 & 39.1 & 29 & 2.46 & 20/20 & $-$0.381 [$-$0.403, $-$0.360] (-64\%) \\
+Global KF (tuned) & 0.673 & 44.6 & 1 & 2.48 & 20/20 & $-$0.461 [$-$0.496, $-$0.427] (-69\%) \\
+Threaded EWMA (tuned) & 0.623 & 40.5 & 73 & 2.44 & 20/20 & $-$0.412 [$-$0.458, $-$0.366] (-66\%) \\
+Ridge effects model (tuned) & 0.576 & 35.2 & 224 & 2.51 & 20/20 & $-$0.365 [$-$0.389, $-$0.341] (-63\%) \\
+Same-design ridge (tuned) & 0.584 & 35.5 & 237 & 2.53 & 20/20 & $-$0.372 [$-$0.394, $-$0.350] (-64\%) \\
+\quad with predictive variance & 0.531 & 33.6 & 124 & 2.53 & 20/20 & $-$0.320 [$-$0.341, $-$0.299] (-60\%) \\
+Same-design RLS with forgetting (tuned) & 0.364 & 21.0 & 229 & 2.51 & 20/20 & $-$0.153 [$-$0.179, $-$0.127] (-42\%) \\
+\quad with predictive variance & 0.295 & 17.3 & 162 & 2.51 & 20/20 & $-$0.084 [$-$0.100, $-$0.068] (-28\%) \\
+Contextual KF & 0.209 & 13.5 & 21 & 2.43 & 9/20 & $+$0.002 [$-$0.001, $+$0.004] (+1\%) \\
+\textbf{Decomposed contextual filter} & 0.211 & 13.8 & 11 & 2.43 & -- & -- \\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{Interaction, drift and nonlinear wear, seeds 121--128}} \\
+Adaptive calibration only & 0.690 & 44.9 & 31 & 2.51 & 8/8 & $-$0.418 [$-$0.459, $-$0.376] (-61\%) \\
+Threaded EWMA (tuned) & 0.765 & 49.9 & 29 & 2.46 & 8/8 & $-$0.492 [$-$0.561, $-$0.424] (-64\%) \\
+Ridge effects model (tuned) & 0.680 & 42.7 & 72 & 2.52 & 8/8 & $-$0.407 [$-$0.467, $-$0.348] (-60\%) \\
+Same-design ridge (tuned) & 0.679 & 42.8 & 68 & 2.49 & 8/8 & $-$0.407 [$-$0.450, $-$0.363] (-60\%) \\
+\quad with predictive variance & 0.621 & 40.8 & 18 & 2.48 & 8/8 & $-$0.349 [$-$0.389, $-$0.308] (-56\%) \\
+Same-design RLS with forgetting (tuned) & 0.420 & 24.9 & 85 & 2.52 & 8/8 & $-$0.147 [$-$0.196, $-$0.099] (-35\%) \\
+\quad with predictive variance & 0.351 & 21.4 & 55 & 2.50 & 7/8 & $-$0.079 [$-$0.123, $-$0.034] (-22\%) \\
+\textbf{Decomposed contextual filter} & 0.272 & 17.6 & 12 & 2.41 & -- & -- \\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{Non-additive discrepancy, seeds 121--128}} \\
+Adaptive calibration only & 0.928 & 57.9 & 111 & 2.38 & 8/8 & $-$0.472 [$-$0.532, $-$0.412] (-51\%) \\
+Threaded EWMA (tuned) & 0.704 & 44.6 & 66 & 2.44 & 8/8 & $-$0.248 [$-$0.295, $-$0.200] (-35\%) \\
+Ridge effects model (tuned) & 0.879 & 55.8 & 79 & 2.30 & 8/8 & $-$0.423 [$-$0.513, $-$0.333] (-48\%) \\
+Same-design ridge (tuned) & 0.896 & 56.5 & 90 & 2.39 & 8/8 & $-$0.440 [$-$0.500, $-$0.380] (-49\%) \\
+\quad with predictive variance & 0.809 & 51.4 & 71 & 2.41 & 8/8 & $-$0.353 [$-$0.409, $-$0.298] (-44\%) \\
+Same-design RLS with forgetting (tuned) & 0.576 & 35.7 & 76 & 2.50 & 8/8 & $-$0.120 [$-$0.161, $-$0.079] (-21\%) \\
+\quad with predictive variance & 0.513 & 32.2 & 57 & 2.48 & 7/8 & $-$0.057 [$-$0.088, $-$0.026] (-11\%) \\
+\textbf{Decomposed contextual filter} & 0.456 & 28.7 & 46 & 2.42 & -- & -- \\
+\bottomrule
+\end{tabular*}
+\end{table*}

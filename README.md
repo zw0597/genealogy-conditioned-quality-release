@@ -15,6 +15,7 @@ Code, pre-specified study protocols and per-run outputs for the manuscript
 | Measured CMP wafers (PHM 2016) | `code/cmp/` | `code/results/supp14`–`supp17` |
 | Measured pharmaceutical tablet batches | `code/pharma/` | `code/results/supp18` |
 | Measured TubeBEND and RDDAC records (supplement) | `realdata/`, `code/rddac/`, `cie_measured_transfer.py` | `code/results/cie_measured_*` |
+| Figures of the JPC manuscript (`python figures_jpc.py F1`…`F9`; checks every plotted number against `code/tables_tex/`) | `code/figures_jpc.py`, `code/jpc_logging.py` | `code/figs_jpc/` |
 | Summaries, Holm adjustment, tables and figures | `code/cie_supplement*_summary.py`, `code/tables*.py`, `code/figures.py` | |
 
 Every confirmatory study was fixed in a dated protocol file before its runs (`code/SUPPLEMENT_PROTOCOL_*.md`).

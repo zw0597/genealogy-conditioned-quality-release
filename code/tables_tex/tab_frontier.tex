@@ -1,0 +1,29 @@
+\begin{table}[!t]
+\centering
+\caption{Cost--escape frontier (seeds 131--138). Calibrated gate with fixed or cost-derived $\alpha$ against Bayes-risk rules optimised with an inflated design $c_{FA}$, which trade cost for fewer escapes; all policies are scored with the default costs ($c_{FA}=50$). $J$: cost per part; FA: false accepts over eight seeds; ppm: false accepts per million accepted parts with exact Poisson 95\% interval; hold rate in \%.}\label{tab:frontier}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrlr@{}}
+\toprule
+Policy & $J$ & FA & ppm & Hold \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Immature surrogate (40 runs)}} \\
+Gate, fixed $\alpha$ & 0.315 & 15 & 202 [113, 333] & 20.3 \\
+Gate, cost-derived $\alpha$ & 0.293 & 23 & 303 [192, 455] & 18.5 \\
+Bayes rule, $c_{FA}=15$ & 0.216 & 176 & 2057 [1765, 2385] & 7.4 \\
+Bayes rule, $c_{FA}=50$ & 0.230 & 92 & 1126 [908, 1381] & 11.5 \\
+Bayes rule, $c_{FA}=150$ & 0.264 & 56 & 714 [540, 928] & 15.0 \\
+Bayes rule, $c_{FA}=500$ & 0.299 & 22 & 293 [184, 444] & 18.6 \\
+Bayes rule, $c_{FA}=1500$ & 0.338 & 7 & 97 [39, 200] & 21.7 \\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{Mature surrogate (200 runs)}} \\
+Gate, fixed $\alpha$ & 0.220 & 5 & 63 [20, 146] & 14.4 \\
+Gate, cost-derived $\alpha$ & 0.212 & 5 & 62 [20, 146] & 13.8 \\
+Bayes rule, $c_{FA}=15$ & 0.205 & 205 & 2361 [2049, 2707] & 5.7 \\
+Bayes rule, $c_{FA}=50$ & 0.175 & 72 & 855 [669, 1076] & 8.5 \\
+Bayes rule, $c_{FA}=150$ & 0.178 & 12 & 146 [76, 255] & 10.8 \\
+Bayes rule, $c_{FA}=500$ & 0.210 & 1 & 13 [0, 70] & 13.3 \\
+Bayes rule, $c_{FA}=1500$ & 0.247 & 0 & 0 [0, 48] & 15.8 \\
+\bottomrule
+\end{tabular*}
+\end{table}

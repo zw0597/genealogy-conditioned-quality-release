@@ -1,0 +1,37 @@
+\begin{table*}[!t]
+\centering
+\caption{Release of measured tablet batches (public record of 1005 production batches with raw-material lot genealogy). Evaluation segment of 405 batches after a 300-batch pilot and a 300-batch tuning segment; strong virtual-metrology channel (incoming raw-material tests, in-process checks and compression features); one-sided limits at 3 scaled MAD from the pilot median per strength; 50\% of the batches tested with a delay of 5 batches; means over 20 sampling seeds. $J$: cost per batch, holds in \%, FA: false accepts per replay, miscoverage in \%; filter minus method with 95\% paired interval (wins of the filter). The two ablations use the full filter's hyper-parameters.}\label{tab:pharma}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrl@{}}
+\toprule
+Correction & $J$ & Hold & FA & Miscov. & Filter $-$ method (wins) \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Total impurities (upper limit); 1.2\% of evaluated batches nonconforming}} \\
+Adaptive calibration only & 0.156 & 10.4 & 0.00 & 3.7 & $+$0.031 [$+$0.005, $+$0.057] (12/20) \\
+Global Kalman offset & 0.300 & 8.0 & 1.45 & 3.8 & $-$0.113 [$-$0.168, $-$0.057] (14/20) \\
+Threaded EWMA & 0.310 & 7.5 & 1.60 & 4.9 & $-$0.123 [$-$0.196, $-$0.050] (12/20) \\
+Same-design ridge & 0.256 & 8.8 & 1.00 & 4.8 & $-$0.069 [$-$0.149, $+$0.011] (8/20) \\
+\quad with predictive variance & 0.153 & 9.8 & 0.05 & 4.6 & $+$0.034 [$+$0.007, $+$0.061] (9/20) \\
+Same-design RLS & 0.200 & 8.4 & 0.60 & 5.1 & $-$0.013 [$-$0.059, $+$0.033] (5/20) \\
+\quad with predictive variance & 0.196 & 8.9 & 0.50 & 4.9 & $-$0.009 [$-$0.032, $+$0.014] (8/20) \\
+Gradient-boosted residual model & 0.190 & 9.0 & 0.45 & 4.2 & $-$0.003 [$-$0.065, $+$0.059] (6/20) \\
+\textbf{Genealogy-conditioned filter} & 0.187 & 9.2 & 0.40 & 4.3 & -- \\
+\quad API-lot context only & 0.248 & 9.1 & 0.90 & 4.5 & $-$0.061 [$-$0.132, $+$0.010] (11/20) \\
+\quad excipient-lot context only & 0.191 & 9.1 & 0.45 & 4.2 & $-$0.005 [$-$0.017, $+$0.007] (2/20) \\
+\addlinespace
+\multicolumn{6}{@{}l}{\emph{Minimum dissolution (lower limit); 0.5\% of evaluated batches nonconforming}} \\
+Adaptive calibration only & 0.877 & 57.7 & 0.10 & 4.6 & $-$0.289 [$-$0.336, $-$0.243] (20/20) \\
+Global Kalman offset & 0.731 & 41.8 & 0.85 & 4.5 & $-$0.144 [$-$0.173, $-$0.114] (20/20) \\
+Threaded EWMA & 0.574 & 36.6 & 0.20 & 4.7 & $+$0.014 [$-$0.012, $+$0.040] (9/20) \\
+Same-design ridge & 0.730 & 41.6 & 0.85 & 4.8 & $-$0.142 [$-$0.182, $-$0.101] (19/20) \\
+\quad with predictive variance & 0.736 & 41.2 & 0.95 & 4.8 & $-$0.148 [$-$0.186, $-$0.110] (18/20) \\
+Same-design RLS & 0.587 & 36.7 & 0.30 & 4.8 & $+$0.000 [$-$0.020, $+$0.021] (10/20) \\
+\quad with predictive variance & 0.568 & 37.0 & 0.10 & 4.7 & $+$0.020 [$-$0.003, $+$0.042] (10/20) \\
+Gradient-boosted residual model & 0.683 & 35.6 & 1.20 & 5.0 & $-$0.095 [$-$0.154, $-$0.036] (14/20) \\
+\textbf{Genealogy-conditioned filter} & 0.588 & 36.7 & 0.30 & 4.8 & -- \\
+\quad API-lot context only & 0.712 & 36.8 & 1.30 & 4.8 & $-$0.125 [$-$0.156, $-$0.093] (19/20) \\
+\quad excipient-lot context only & 0.598 & 37.4 & 0.30 & 4.8 & $-$0.010 [$-$0.031, $+$0.011] (14/20) \\
+\bottomrule
+\end{tabular*}
+\end{table*}
