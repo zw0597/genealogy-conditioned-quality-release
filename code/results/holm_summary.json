@@ -1,0 +1,200 @@
+[
+ {
+  "name": "Filter vs calibration only, fresh seeds",
+  "protocol": 6,
+  "n": 20,
+  "pct": -64.35273534027165,
+  "wins": 20,
+  "p": 3.6395190610439645e-19,
+  "p_holm": 7.642990028192325e-18
+ },
+ {
+  "name": "Filter vs threaded EWMA, fresh seeds",
+  "protocol": 6,
+  "n": 20,
+  "pct": -66.12967355388899,
+  "wins": 20,
+  "p": 9.880245294695389e-14,
+  "p_holm": 1.8772466059921238e-12
+ },
+ {
+  "name": "Filter vs ridge effects, fresh seeds",
+  "protocol": 6,
+  "n": 20,
+  "pct": -63.3570485099339,
+  "wins": 20,
+  "p": 4.654092454079532e-18,
+  "p_holm": 9.308184908159064e-17
+ },
+ {
+  "name": "Filter vs same-design RLS, fresh seeds",
+  "protocol": 8,
+  "n": 20,
+  "pct": -41.975610214397115,
+  "wins": 20,
+  "p": 1.854139327505344e-10,
+  "p_holm": 3.1520368567590847e-09
+ },
+ {
+  "name": "Filter vs RLS with variance, fresh seeds",
+  "protocol": 11,
+  "n": 20,
+  "pct": -28.391400822930745,
+  "wins": 20,
+  "p": 1.2613321479373535e-09,
+  "p_holm": 1.8919982219060304e-08
+ },
+ {
+  "name": "Filter vs ML residual model (GBM), fresh seeds",
+  "protocol": 17,
+  "n": 20,
+  "pct": -64.03099240186746,
+  "wins": 20,
+  "p": 3.324324364737541e-22,
+  "p_holm": 7.31351360242259e-21
+ },
+ {
+  "name": "Filter vs calibration only, new lines",
+  "protocol": 6,
+  "n": 12,
+  "pct": -70.46250916251061,
+  "wins": 12,
+  "p": 6.793308173819871e-08,
+  "p_holm": 9.51063144334782e-07
+ },
+ {
+  "name": "Filter vs RLS with variance, new lines",
+  "protocol": 11,
+  "n": 12,
+  "pct": -23.6663819039483,
+  "wins": 11,
+  "p": 0.003681629180555436,
+  "p_holm": 0.03313466262499892
+ },
+ {
+  "name": "VoI-R+ vs RO-only, new lines",
+  "protocol": 6,
+  "n": 12,
+  "pct": 0.12845902692287336,
+  "wins": 5,
+  "p": 0.5413531299003141,
+  "p_holm": 1.0
+ },
+ {
+  "name": "VoI-R+ vs RO-only, immature surrogate",
+  "protocol": 6,
+  "n": 20,
+  "pct": -0.5429433694301442,
+  "wins": 15,
+  "p": 0.048430369029968376,
+  "p_holm": 0.2905822141798102
+ },
+ {
+  "name": "Bayes-risk rule vs calibrated gate, default costs",
+  "protocol": 6,
+  "n": 8,
+  "pct": -20.1754428643018,
+  "wins": 8,
+  "p": 0.00011524376644088814,
+  "p_holm": 0.0012676814308497696
+ },
+ {
+  "name": "CMP: filter vs RLS with variance",
+  "protocol": 14,
+  "n": 20,
+  "pct": 0.1787980159187906,
+  "wins": 11,
+  "p": 0.7920772918518239,
+  "p_holm": 1.0
+ },
+ {
+  "name": "CMP: filter vs threaded EWMA",
+  "protocol": 14,
+  "n": 20,
+  "pct": -11.058196994136772,
+  "wins": 20,
+  "p": 2.4046055608811774e-10,
+  "p_holm": 3.847368897409884e-09
+ },
+ {
+  "name": "CMP: filter vs ML residual model (GBM)",
+  "protocol": 17,
+  "n": 20,
+  "pct": 7.544658060121978,
+  "wins": 4,
+  "p": 0.010596883238285807,
+  "p_holm": 0.08477506590628646
+ },
+ {
+  "name": "CMP usage-aware VM: filter vs RLS with variance",
+  "protocol": 15,
+  "n": 20,
+  "pct": -10.791341626256239,
+  "wins": 17,
+  "p": 1.0605164500977399e-05,
+  "p_holm": 0.0001378671385127062
+ },
+ {
+  "name": "Self-tuning bank vs hand-set filter, fresh seeds",
+  "protocol": 16,
+  "n": 20,
+  "pct": -4.031330958549222,
+  "wins": 18,
+  "p": 2.0061795060058574e-05,
+  "p_holm": 0.0002407415407207029
+ },
+ {
+  "name": "Tablets, impurities: filter vs calibration only",
+  "protocol": 18,
+  "n": 20,
+  "pct": 20.079365079365083,
+  "wins": 12,
+  "p": 0.02140096276459575,
+  "p_holm": 0.14980673935217026
+ },
+ {
+  "name": "Tablets, impurities: filter vs RLS with variance",
+  "protocol": 18,
+  "n": 20,
+  "pct": -4.512464499842222,
+  "wins": 8,
+  "p": 0.4325132378415014,
+  "p_holm": 1.0
+ },
+ {
+  "name": "Tablets, impurities: filter vs ML residual model (GBM)",
+  "protocol": 18,
+  "n": 20,
+  "pct": -1.5934959349593507,
+  "wins": 6,
+  "p": 0.9200726563198244,
+  "p_holm": 1.0
+ },
+ {
+  "name": "Tablets, dissolution: filter vs calibration only",
+  "protocol": 18,
+  "n": 20,
+  "pct": -32.99085151301901,
+  "wins": 20,
+  "p": 5.6542236128761924e-11,
+  "p_holm": 1.0177602503177146e-09
+ },
+ {
+  "name": "Tablets, dissolution: filter vs RLS with variance",
+  "protocol": 18,
+  "n": 20,
+  "pct": 3.466261001847224,
+  "wins": 10,
+  "p": 0.08283681614244646,
+  "p_holm": 0.41418408071223234
+ },
+ {
+  "name": "Tablets, dissolution: filter vs ML residual model (GBM)",
+  "protocol": 18,
+  "n": 20,
+  "pct": -13.913751017087067,
+  "wins": 14,
+  "p": 0.0031552726525212967,
+  "p_holm": 0.03155272652521297
+ }
+]

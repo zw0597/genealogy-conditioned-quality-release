@@ -1,0 +1,61 @@
+{
+ "part": "X8",
+ "regime": "nominal",
+ "seed": 302,
+ "rows": [
+  {
+   "regime": "nominal",
+   "seed": 302,
+   "quota": 0.005,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.2814444444444444,
+   "FA": 1,
+   "FR": 0,
+   "hold": 84.6888888888889,
+   "acc": 15.311111111111112,
+   "n": 4500
+  },
+  {
+   "regime": "nominal",
+   "seed": 302,
+   "quota": 0.005,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.462,
+   "FA": 0,
+   "FR": 0,
+   "hold": 30.8,
+   "acc": 69.19999999999999,
+   "n": 4500
+  },
+  {
+   "regime": "nominal",
+   "seed": 302,
+   "quota": 0.015,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.2814444444444444,
+   "FA": 1,
+   "FR": 0,
+   "hold": 84.6888888888889,
+   "acc": 15.311111111111112,
+   "n": 4500
+  },
+  {
+   "regime": "nominal",
+   "seed": 302,
+   "quota": 0.015,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.462,
+   "FA": 0,
+   "FR": 0,
+   "hold": 30.8,
+   "acc": 69.19999999999999,
+   "n": 4500
+  }
+ ],
+ "task": "X8_nominal_302",
+ "wall_s": 918.5185236249818
+}

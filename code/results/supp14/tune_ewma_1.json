@@ -1,0 +1,1 @@
+{"part": "tune", "method": "ewma", "par": [0.01, 0.05], "lpd": -3.112785408098328, "task": "tune_ewma_1", "wall_s": 10.16145937499823}

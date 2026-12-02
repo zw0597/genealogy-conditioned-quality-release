@@ -1,0 +1,61 @@
+{
+ "part": "X8",
+ "regime": "short_runs",
+ "seed": 306,
+ "rows": [
+  {
+   "regime": "short_runs",
+   "seed": 306,
+   "quota": 0.005,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.06,
+   "FA": 0,
+   "FR": 0,
+   "hold": 70.66666666666667,
+   "acc": 29.333333333333332,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 306,
+   "quota": 0.005,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.5584444444444444,
+   "FA": 1,
+   "FR": 0,
+   "hold": 36.48888888888889,
+   "acc": 63.46666666666667,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 306,
+   "quota": 0.015,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.06,
+   "FA": 0,
+   "FR": 0,
+   "hold": 70.66666666666667,
+   "acc": 29.333333333333332,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 306,
+   "quota": 0.015,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.5584444444444444,
+   "FA": 1,
+   "FR": 0,
+   "hold": 36.48888888888889,
+   "acc": 63.46666666666667,
+   "n": 4500
+  }
+ ],
+ "task": "X8_short_runs_306",
+ "wall_s": 917.816225165996
+}

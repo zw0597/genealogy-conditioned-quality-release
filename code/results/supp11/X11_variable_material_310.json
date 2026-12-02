@@ -1,0 +1,21 @@
+{
+ "part": "X11",
+ "regime": "variable_material",
+ "seed": 310,
+ "rows": [
+  {
+   "regime": "variable_material",
+   "seed": 310,
+   "quota": 0.005,
+   "arm": "rls_var_ro",
+   "cost": 0.7536666666666667,
+   "FA": 0,
+   "FR": 0,
+   "hold": 50.24444444444445,
+   "acc": 49.62222222222222,
+   "n": 4500
+  }
+ ],
+ "task": "X11_variable_material_310",
+ "wall_s": 553.2628727080009
+}

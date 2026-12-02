@@ -1,0 +1,82 @@
+{
+ "imp_S_none": null,
+ "imp_S_global_kf": 2.0,
+ "imp_S_ewma": [
+  0.005,
+  0.02
+ ],
+ "imp_S_ridge": 10.0,
+ "imp_S_ridge_var": 3.0,
+ "imp_S_rls": [
+  1.0,
+  0.1
+ ],
+ "imp_S_rls_var": [
+  1.0,
+  0.1
+ ],
+ "imp_S_filter": [
+  0.5,
+  2.0
+ ],
+ "imp_W_none": null,
+ "imp_W_global_kf": 1.0,
+ "imp_W_ewma": [
+  0.005,
+  0.02
+ ],
+ "imp_W_ridge": 10.0,
+ "imp_W_ridge_var": 10.0,
+ "imp_W_rls": [
+  0.995,
+  0.1
+ ],
+ "imp_W_rls_var": [
+  0.995,
+  0.1
+ ],
+ "imp_W_filter": [
+  0.71,
+  2.0
+ ],
+ "dis_S_none": null,
+ "dis_S_global_kf": 0.5,
+ "dis_S_ewma": [
+  0.005,
+  0.02
+ ],
+ "dis_S_ridge": 30.0,
+ "dis_S_ridge_var": 30.0,
+ "dis_S_rls": [
+  1.0,
+  0.1
+ ],
+ "dis_S_rls_var": [
+  1.0,
+  0.1
+ ],
+ "dis_S_filter": [
+  0.5,
+  0.5
+ ],
+ "dis_W_none": null,
+ "dis_W_global_kf": 1.0,
+ "dis_W_ewma": [
+  0.005,
+  0.02
+ ],
+ "dis_W_ridge": 30.0,
+ "dis_W_ridge_var": 30.0,
+ "dis_W_rls": [
+  1.0,
+  0.1
+ ],
+ "dis_W_rls_var": [
+  1.0,
+  0.1
+ ],
+ "dis_W_filter": [
+  0.5,
+  0.5
+ ]
+}

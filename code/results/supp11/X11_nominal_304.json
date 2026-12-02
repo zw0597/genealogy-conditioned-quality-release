@@ -1,0 +1,21 @@
+{
+ "part": "X11",
+ "regime": "nominal",
+ "seed": 304,
+ "rows": [
+  {
+   "regime": "nominal",
+   "seed": 304,
+   "quota": 0.005,
+   "arm": "rls_var_ro",
+   "cost": 0.384,
+   "FA": 0,
+   "FR": 0,
+   "hold": 25.6,
+   "acc": 74.3111111111111,
+   "n": 4500
+  }
+ ],
+ "task": "X11_nominal_304",
+ "wall_s": 646.7314789580123
+}

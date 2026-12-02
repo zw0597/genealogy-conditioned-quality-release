@@ -1,0 +1,1 @@
+{"part": "tune", "char": "imp", "chan": "S", "method": "filter", "par": [0.5, 2.0], "lpd": 1.2739419479491838, "task": "tune_imp_S_filter_2", "wall_s": 0.6692679999978282}

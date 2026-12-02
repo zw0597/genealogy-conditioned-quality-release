@@ -1,0 +1,40 @@
+{
+ "part": "U",
+ "seed": 122,
+ "plant": "M4",
+ "variant": "static_aci",
+ "par": null,
+ "m": {
+  "n": 11700,
+  "bad": 3.709401709401709,
+  "acc": 47.547008547008545,
+  "rej": 0.0,
+  "hold": 52.45299145299145,
+  "FA": 17,
+  "FR": 0,
+  "FA_ppm": 1452.991452991453,
+  "escape_ppm": 3055.9050871831746,
+  "FRR": 0.0,
+  "esc": 0.0,
+  "miss": 0.0,
+  "cost": 0.8594444444444445,
+  "cost_q": 0.8594444444444445,
+  "dec_yield": 0.0,
+  "lat_mean": 0.0029999999999999996,
+  "lat_p95": 0.0,
+  "miscov": 2.394678492239468,
+  "calls": 0,
+  "audits": 0,
+  "refresh_decisions": [],
+  "miscov_ro": 2.394678492239468,
+  "miscov_ro_ambiguous": 0.4291845493562232,
+  "n_ambiguous_gauged": 1165,
+  "lpd": 7.837481165785655,
+  "miscov_by_stratum": {
+   "0": 2.394678492239468
+  },
+  "forced": 0
+ },
+ "task": "U_M4_static_aci_s122",
+ "wall_s": 9.715250207998906
+}

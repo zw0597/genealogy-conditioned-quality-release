@@ -1,0 +1,40 @@
+{
+ "part": "U11",
+ "seed": 110,
+ "plant": "M0",
+ "variant": "ridge_slope_var",
+ "par": 0.3,
+ "m": {
+  "n": 11700,
+  "bad": 2.9914529914529915,
+  "acc": 59.77777777777777,
+  "rej": 0.13675213675213677,
+  "hold": 40.085470085470085,
+  "FA": 0,
+  "FR": 0,
+  "FA_ppm": 0.0,
+  "escape_ppm": 0.0,
+  "FRR": 0.0,
+  "esc": 0.0,
+  "miss": 0.0,
+  "cost": 0.6012820512820513,
+  "cost_q": 0.6012820512820513,
+  "dec_yield": 0.0,
+  "lat_mean": 0.0029999999999999996,
+  "lat_p95": 0.0,
+  "miscov": 2.482876712328767,
+  "calls": 0,
+  "audits": 0,
+  "refresh_decisions": [],
+  "miscov_ro": 2.482876712328767,
+  "miscov_ro_ambiguous": 0.9533898305084746,
+  "n_ambiguous_gauged": 944,
+  "lpd": 9.001926438837197,
+  "miscov_by_stratum": {
+   "0": 2.482876712328767
+  },
+  "forced": 0
+ },
+ "task": "U11_M0_ridge_slope_s110",
+ "wall_s": 12.29573558300035
+}

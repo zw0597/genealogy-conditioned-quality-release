@@ -1,0 +1,87 @@
+{
+ "part": "X",
+ "regime": "variable_material",
+ "seed": 312,
+ "rows": [
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.005,
+   "arm": "static_ro",
+   "calls": 0,
+   "cost": 1.3783333333333334,
+   "FA": 0,
+   "FR": 0,
+   "hold": 91.88888888888889,
+   "acc": 8.088888888888889,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.005,
+   "arm": "final_ro",
+   "calls": 0,
+   "cost": 0.24266666666666667,
+   "FA": 0,
+   "FR": 0,
+   "hold": 16.11111111111111,
+   "acc": 83.66666666666667,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.005,
+   "arm": "final_voi",
+   "calls": 8,
+   "cost": 0.24286666666666668,
+   "FA": 0,
+   "FR": 0,
+   "hold": 16.08888888888889,
+   "acc": 83.66666666666667,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.015,
+   "arm": "static_ro",
+   "calls": 0,
+   "cost": 1.3783333333333334,
+   "FA": 0,
+   "FR": 0,
+   "hold": 91.88888888888889,
+   "acc": 8.088888888888889,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.015,
+   "arm": "final_ro",
+   "calls": 0,
+   "cost": 0.24266666666666667,
+   "FA": 0,
+   "FR": 0,
+   "hold": 16.11111111111111,
+   "acc": 83.66666666666667,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.015,
+   "arm": "final_voi",
+   "calls": 12,
+   "cost": 0.24746666666666664,
+   "FA": 0,
+   "FR": 0,
+   "hold": 16.377777777777776,
+   "acc": 83.37777777777777,
+   "n": 4500
+  }
+ ],
+ "task": "X_variable_material_312",
+ "wall_s": 536.7150444580038
+}

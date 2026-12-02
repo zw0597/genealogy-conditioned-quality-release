@@ -1,0 +1,40 @@
+{
+ "part": "U11",
+ "seed": 128,
+ "plant": "Mall",
+ "variant": "ridge_slope_var",
+ "par": 0.3,
+ "m": {
+  "n": 11700,
+  "bad": 5.6581196581196584,
+  "acc": 53.72649572649573,
+  "rej": 0.23931623931623933,
+  "hold": 46.034188034188034,
+  "FA": 0,
+  "FR": 0,
+  "FA_ppm": 0.0,
+  "escape_ppm": 0.0,
+  "FRR": 0.0,
+  "esc": 0.0,
+  "miss": 0.0,
+  "cost": 0.6905128205128205,
+  "cost_q": 0.6905128205128205,
+  "dec_yield": 0.0,
+  "lat_mean": 0.0029999999999999996,
+  "lat_p95": 0.0,
+  "miscov": 2.461799660441426,
+  "calls": 0,
+  "audits": 0,
+  "refresh_decisions": [],
+  "miscov_ro": 2.461799660441426,
+  "miscov_ro_ambiguous": 1.141769743101808,
+  "n_ambiguous_gauged": 1051,
+  "lpd": 8.793779303570117,
+  "miscov_by_stratum": {
+   "0": 2.461799660441426
+  },
+  "forced": 0
+ },
+ "task": "U11_Mall_ridge_slope_s128",
+ "wall_s": 8.008384084008867
+}

@@ -1,0 +1,61 @@
+{
+ "part": "X8",
+ "regime": "variable_material",
+ "seed": 312,
+ "rows": [
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.005,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.1843333333333332,
+   "FA": 0,
+   "FR": 0,
+   "hold": 78.95555555555556,
+   "acc": 21.044444444444444,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.005,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.6133333333333333,
+   "FA": 0,
+   "FR": 0,
+   "hold": 40.88888888888889,
+   "acc": 59.02222222222222,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.015,
+   "arm": "ridge_slope_ro",
+   "calls": 0,
+   "cost": 1.1843333333333332,
+   "FA": 0,
+   "FR": 0,
+   "hold": 78.95555555555556,
+   "acc": 21.044444444444444,
+   "n": 4500
+  },
+  {
+   "regime": "variable_material",
+   "seed": 312,
+   "quota": 0.015,
+   "arm": "rls_ro",
+   "calls": 0,
+   "cost": 0.6133333333333333,
+   "FA": 0,
+   "FR": 0,
+   "hold": 40.88888888888889,
+   "acc": 59.02222222222222,
+   "n": 4500
+  }
+ ],
+ "task": "X8_variable_material_312",
+ "wall_s": 918.2836499999976
+}

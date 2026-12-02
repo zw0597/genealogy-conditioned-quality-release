@@ -1,0 +1,21 @@
+{
+ "part": "X11",
+ "regime": "short_runs",
+ "seed": 305,
+ "rows": [
+  {
+   "regime": "short_runs",
+   "seed": 305,
+   "quota": 0.005,
+   "arm": "rls_var_ro",
+   "cost": 0.5433333333333333,
+   "FA": 0,
+   "FR": 0,
+   "hold": 36.22222222222222,
+   "acc": 63.37777777777778,
+   "n": 4500
+  }
+ ],
+ "task": "X11_short_runs_305",
+ "wall_s": 647.5328657079954
+}

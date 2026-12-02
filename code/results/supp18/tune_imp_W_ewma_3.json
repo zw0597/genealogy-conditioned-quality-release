@@ -1,0 +1,1 @@
+{"part": "tune", "char": "imp", "chan": "W", "method": "ewma", "par": [0.05, 0.2], "lpd": 0.9292927667860155, "task": "tune_imp_W_ewma_3", "wall_s": 7.823804166982882}

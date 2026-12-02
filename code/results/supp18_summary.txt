@@ -1,0 +1,288 @@
+== imp S k=3 rho=0.5
+  none       J 0.156 FA 0.00 FR 0.00 hold 10.4 bad  1.2 mis  3.7  filter-none: +0.031 [+0.005,+0.057] 12/20 (+20%)
+  global_kf  J 0.300 FA 1.45 FR 0.00 hold  8.0 bad  1.2 mis  3.8  filter-global_kf: -0.113 [-0.168,-0.057] 14/20 (-38%)
+  ewma       J 0.310 FA 1.60 FR 0.00 hold  7.5 bad  1.2 mis  4.9  filter-ewma: -0.123 [-0.196,-0.050] 12/20 (-40%)
+  ridge      J 0.256 FA 1.00 FR 0.00 hold  8.8 bad  1.2 mis  4.8  filter-ridge: -0.069 [-0.149,+0.011] 8/20 (-27%)
+  ridge_var  J 0.153 FA 0.05 FR 0.00 hold  9.8 bad  1.2 mis  4.6  filter-ridge_var: +0.034 [+0.007,+0.061] 9/20 (+22%)
+  rls        J 0.200 FA 0.60 FR 0.00 hold  8.4 bad  1.2 mis  5.1  filter-rls: -0.013 [-0.059,+0.033] 5/20 (-7%)
+  rls_var    J 0.196 FA 0.50 FR 0.00 hold  8.9 bad  1.2 mis  4.9  filter-rls_var: -0.009 [-0.032,+0.014] 8/20 (-5%)
+  gbm_ent    J 0.190 FA 0.45 FR 0.00 hold  9.0 bad  1.2 mis  4.2  filter-gbm_ent: -0.003 [-0.065,+0.059] 6/20 (-2%)
+  filter     J 0.187 FA 0.40 FR 0.00 hold  9.2 bad  1.2 mis  4.3
+  filter_api J 0.248 FA 0.90 FR 0.00 hold  9.1 bad  1.2 mis  4.5  filter-filter_api: -0.061 [-0.132,+0.010] 11/20 (-25%)
+  filter_exc J 0.191 FA 0.45 FR 0.00 hold  9.1 bad  1.2 mis  4.2  filter-filter_exc: -0.005 [-0.017,+0.007] 2/20 (-2%)
+== imp S k=3 rho=0.2
+  none       J 0.157 FA 0.00 FR 0.00 hold 10.5 bad  1.2 mis  1.9  filter-none: +0.008 [-0.009,+0.025] 9/20 (+5%)
+  global_kf  J 0.195 FA 0.40 FR 0.00 hold  9.7 bad  1.2 mis  2.4  filter-global_kf: -0.030 [-0.061,+0.001] 8/20 (-15%)
+  ewma       J 0.252 FA 1.00 FR 0.00 hold  8.6 bad  1.2 mis  3.3  filter-ewma: -0.087 [-0.153,-0.020] 8/20 (-34%)
+  ridge      J 0.184 FA 0.30 FR 0.00 hold  9.8 bad  1.2 mis  2.7  filter-ridge: -0.018 [-0.046,+0.009] 7/20 (-10%)
+  ridge_var  J 0.153 FA 0.00 FR 0.00 hold 10.2 bad  1.2 mis  2.4  filter-ridge_var: +0.012 [-0.007,+0.031] 8/20 (+8%)
+  rls        J 0.185 FA 0.35 FR 0.00 hold  9.4 bad  1.2 mis  3.3  filter-rls: -0.019 [-0.041,+0.003] 4/20 (-10%)
+  rls_var    J 0.171 FA 0.20 FR 0.00 hold  9.8 bad  1.2 mis  3.1  filter-rls_var: -0.006 [-0.018,+0.006] 7/20 (-4%)
+  gbm_ent    J 0.207 FA 0.50 FR 0.00 hold  9.7 bad  1.2 mis  2.3  filter-gbm_ent: -0.042 [-0.078,-0.006] 13/20 (-20%)
+  filter     J 0.165 FA 0.15 FR 0.00 hold  9.8 bad  1.2 mis  3.2
+  filter_api J 0.276 FA 1.10 FR 0.00 hold  9.3 bad  1.2 mis  3.3  filter-filter_api: -0.111 [-0.172,-0.049] 10/20 (-40%)
+  filter_exc J 0.193 FA 0.40 FR 0.00 hold  9.6 bad  1.2 mis  3.3  filter-filter_exc: -0.028 [-0.058,+0.002] 4/20 (-14%)
+== imp S k=3 rho=1
+  none       J 0.148 FA 0.00 FR 0.00 hold  9.9 bad  1.2 mis  6.2  filter-none: +0.094
+  global_kf  J 0.223 FA 1.00 FR 0.00 hold  6.7 bad  1.2 mis  6.7  filter-global_kf: +0.019
+  ewma       J 0.223 FA 1.00 FR 0.00 hold  6.7 bad  1.2 mis  6.9  filter-ewma: +0.019
+  ridge      J 0.235 FA 1.00 FR 0.00 hold  7.4 bad  1.2 mis  6.4  filter-ridge: +0.007
+  ridge_var  J 0.249 FA 1.00 FR 0.00 hold  8.4 bad  1.2 mis  5.9  filter-ridge_var: -0.007
+  rls        J 0.235 FA 1.00 FR 0.00 hold  7.4 bad  1.2 mis  7.2  filter-rls: +0.007
+  rls_var    J 0.238 FA 1.00 FR 0.00 hold  7.7 bad  1.2 mis  7.2  filter-rls_var: +0.004
+  gbm_ent    J 0.235 FA 1.00 FR 0.00 hold  7.4 bad  1.2 mis  6.9  filter-gbm_ent: +0.007
+  filter     J 0.242 FA 1.00 FR 0.00 hold  7.9 bad  1.2 mis  5.7
+  filter_api J 0.246 FA 1.00 FR 0.00 hold  8.1 bad  1.2 mis  6.2  filter-filter_api: -0.004
+  filter_exc J 0.246 FA 1.00 FR 0.00 hold  8.1 bad  1.2 mis  5.9  filter-filter_exc: -0.004
+== imp S k=4 rho=0.5
+  none       J 0.185 FA 0.40 FR 0.00 hold  9.0 bad  1.0 mis  3.7  filter-none: -0.011 [-0.051,+0.029] 16/20 (-6%)
+  global_kf  J 0.246 FA 1.35 FR 0.00 hold  5.3 bad  1.0 mis  3.8  filter-global_kf: -0.072 [-0.122,-0.022] 10/20 (-29%)
+  ewma       J 0.269 FA 1.65 FR 0.00 hold  4.3 bad  1.0 mis  4.9  filter-ewma: -0.095 [-0.158,-0.031] 11/20 (-35%)
+  ridge      J 0.287 FA 1.65 FR 0.00 hold  5.5 bad  1.0 mis  4.8  filter-ridge: -0.113 [-0.181,-0.045] 12/20 (-39%)
+  ridge_var  J 0.192 FA 0.65 FR 0.00 hold  7.5 bad  1.0 mis  4.6  filter-ridge_var: -0.018 [-0.050,+0.013] 15/20 (-10%)
+  rls        J 0.187 FA 0.80 FR 0.00 hold  5.9 bad  1.0 mis  5.1  filter-rls: -0.013 [-0.050,+0.024] 6/20 (-7%)
+  rls_var    J 0.164 FA 0.55 FR 0.00 hold  6.4 bad  1.0 mis  4.9  filter-rls_var: +0.010 [-0.018,+0.038] 6/20 (+6%)
+  gbm_ent    J 0.244 FA 1.15 FR 0.00 hold  6.8 bad  1.0 mis  4.2  filter-gbm_ent: -0.070 [-0.129,-0.011] 15/20 (-29%)
+  filter     J 0.174 FA 0.60 FR 0.00 hold  6.7 bad  1.0 mis  4.3
+  filter_api J 0.246 FA 1.20 FR 0.00 hold  6.5 bad  1.0 mis  4.5  filter-filter_api: -0.072 [-0.121,-0.023] 13/20 (-29%)
+  filter_exc J 0.167 FA 0.55 FR 0.00 hold  6.6 bad  1.0 mis  4.2  filter-filter_exc: +0.007 [-0.006,+0.021] 4/20 (+4%)
+== imp S k=4 rho=0.2
+  none       J 0.162 FA 0.10 FR 0.00 hold 10.0 bad  1.0 mis  1.9  filter-none: +0.103 [+0.034,+0.173] 9/20 (+64%)
+  global_kf  J 0.307 FA 1.65 FR 0.00 hold  6.9 bad  1.0 mis  2.4  filter-global_kf: -0.042 [-0.105,+0.021] 12/20 (-14%)
+  ewma       J 0.370 FA 2.40 FR 0.00 hold  4.9 bad  1.0 mis  3.3  filter-ewma: -0.105 [-0.179,-0.031] 14/20 (-28%)
+  ridge      J 0.297 FA 1.55 FR 0.00 hold  7.0 bad  1.0 mis  2.7  filter-ridge: -0.031 [-0.095,+0.032] 10/20 (-11%)
+  ridge_var  J 0.137 FA 0.05 FR 0.00 hold  8.7 bad  1.0 mis  2.4  filter-ridge_var: +0.128 [+0.059,+0.197] 7/20 (+94%)
+  rls        J 0.249 FA 1.20 FR 0.00 hold  6.7 bad  1.0 mis  3.3  filter-rls: +0.016 [-0.037,+0.070] 4/20 (+6%)
+  rls_var    J 0.172 FA 0.45 FR 0.00 hold  7.8 bad  1.0 mis  3.1  filter-rls_var: +0.093 [+0.044,+0.142] 5/20 (+54%)
+  gbm_ent    J 0.292 FA 1.50 FR 0.00 hold  7.1 bad  1.0 mis  2.3  filter-gbm_ent: -0.027 [-0.103,+0.049] 10/20 (-9%)
+  filter     J 0.265 FA 1.25 FR 0.00 hold  7.4 bad  1.0 mis  3.2
+  filter_api J 0.413 FA 2.55 FR 0.00 hold  6.5 bad  1.0 mis  3.3  filter-filter_api: -0.147 [-0.217,-0.078] 16/20 (-36%)
+  filter_exc J 0.258 FA 1.20 FR 0.00 hold  7.3 bad  1.0 mis  3.3  filter-filter_exc: +0.007 [-0.014,+0.028] 3/20 (+3%)
+== imp S k=4 rho=1
+  none       J 0.119 FA 0.00 FR 0.00 hold  7.9 bad  1.0 mis  6.2  filter-none: -0.030
+  global_kf  J 0.074 FA 0.00 FR 0.00 hold  4.9 bad  1.0 mis  6.7  filter-global_kf: +0.015
+  ewma       J 0.044 FA 0.00 FR 0.00 hold  3.0 bad  1.0 mis  6.9  filter-ewma: +0.044
+  ridge      J 0.067 FA 0.00 FR 0.00 hold  4.4 bad  1.0 mis  6.4  filter-ridge: +0.022
+  ridge_var  J 0.089 FA 0.00 FR 0.00 hold  5.9 bad  1.0 mis  5.9  filter-ridge_var: +0.000
+  rls        J 0.074 FA 0.00 FR 0.00 hold  4.9 bad  1.0 mis  7.2  filter-rls: +0.015
+  rls_var    J 0.074 FA 0.00 FR 0.00 hold  4.9 bad  1.0 mis  7.2  filter-rls_var: +0.015
+  gbm_ent    J 0.310 FA 2.00 FR 0.00 hold  4.2 bad  1.0 mis  6.9  filter-gbm_ent: -0.221
+  filter     J 0.089 FA 0.00 FR 0.00 hold  5.9 bad  1.0 mis  5.7
+  filter_api J 0.085 FA 0.00 FR 0.00 hold  5.7 bad  1.0 mis  6.2  filter-filter_api: +0.004
+  filter_exc J 0.085 FA 0.00 FR 0.00 hold  5.7 bad  1.0 mis  5.9  filter-filter_exc: +0.004
+== imp W k=3 rho=0.5
+  none       J 0.493 FA 0.00 FR 0.00 hold 32.9 bad  1.2 mis  0.1  filter-none: -0.304 [-0.323,-0.286] 20/20 (-62%)
+  global_kf  J 0.403 FA 0.00 FR 0.00 hold 26.9 bad  1.2 mis  2.2  filter-global_kf: -0.214 [-0.230,-0.199] 20/20 (-53%)
+  ewma       J 0.190 FA 0.00 FR 0.00 hold 12.7 bad  1.2 mis  2.6  filter-ewma: -0.001 [-0.010,+0.008] 9/20 (-1%)
+  ridge      J 0.174 FA 0.00 FR 0.00 hold 11.6 bad  1.2 mis  3.4  filter-ridge: +0.015 [+0.006,+0.023] 5/20 (+9%)
+  ridge_var  J 0.176 FA 0.00 FR 0.00 hold 11.7 bad  1.2 mis  2.8  filter-ridge_var: +0.013 [+0.005,+0.021] 5/20 (+7%)
+  rls        J 0.181 FA 0.00 FR 0.05 hold 12.0 bad  1.2 mis  3.7  filter-rls: +0.008 [+0.005,+0.012] 2/20 (+5%)
+  rls_var    J 0.190 FA 0.00 FR 0.05 hold 12.7 bad  1.2 mis  3.4  filter-rls_var: -0.001 [-0.006,+0.003] 10/20 (-1%)
+  gbm_ent    J 0.156 FA 0.00 FR 0.05 hold 10.3 bad  1.2 mis  4.0  filter-gbm_ent: +0.033 [+0.025,+0.042] 0/20 (+21%)
+  filter     J 0.189 FA 0.00 FR 0.00 hold 12.6 bad  1.2 mis  3.5
+  filter_api J 0.178 FA 0.00 FR 0.00 hold 11.8 bad  1.2 mis  3.2  filter-filter_api: +0.011 [+0.005,+0.018] 2/20 (+6%)
+  filter_exc J 0.208 FA 0.00 FR 0.00 hold 13.9 bad  1.2 mis  3.1  filter-filter_exc: -0.019 [-0.025,-0.013] 19/20 (-9%)
+== imp W k=3 rho=0.2
+  none       J 0.484 FA 0.00 FR 0.00 hold 32.3 bad  1.2 mis  0.6  filter-none: -0.317 [-0.344,-0.289] 20/20 (-65%)
+  global_kf  J 0.401 FA 0.00 FR 0.00 hold 26.8 bad  1.2 mis  1.6  filter-global_kf: -0.233 [-0.254,-0.213] 20/20 (-58%)
+  ewma       J 0.176 FA 0.00 FR 0.00 hold 11.7 bad  1.2 mis  2.7  filter-ewma: -0.008 [-0.017,+0.002] 14/20 (-4%)
+  ridge      J 0.157 FA 0.00 FR 0.00 hold 10.4 bad  1.2 mis  3.5  filter-ridge: +0.011 [+0.004,+0.018] 3/20 (+7%)
+  ridge_var  J 0.160 FA 0.00 FR 0.00 hold 10.7 bad  1.2 mis  3.1  filter-ridge_var: +0.007 [-0.001,+0.016] 6/20 (+5%)
+  rls        J 0.163 FA 0.00 FR 0.10 hold 10.8 bad  1.2 mis  3.9  filter-rls: +0.005 [-0.000,+0.009] 5/20 (+3%)
+  rls_var    J 0.168 FA 0.00 FR 0.05 hold 11.1 bad  1.2 mis  4.0  filter-rls_var: +0.000 [-0.004,+0.004] 7/20 (+0%)
+  gbm_ent    J 0.154 FA 0.00 FR 0.00 hold 10.3 bad  1.2 mis  4.0  filter-gbm_ent: +0.013 [+0.006,+0.021] 3/20 (+9%)
+  filter     J 0.168 FA 0.00 FR 0.05 hold 11.1 bad  1.2 mis  4.1
+  filter_api J 0.157 FA 0.00 FR 0.00 hold 10.4 bad  1.2 mis  3.6  filter-filter_api: +0.011 [+0.002,+0.021] 2/20 (+7%)
+  filter_exc J 0.175 FA 0.00 FR 0.05 hold 11.6 bad  1.2 mis  4.0  filter-filter_exc: -0.007 [-0.012,-0.002] 12/20 (-4%)
+== imp W k=3 rho=1
+  none       J 0.411 FA 0.00 FR 0.00 hold 27.4 bad  1.2 mis  4.0  filter-none: -0.226
+  global_kf  J 0.370 FA 0.00 FR 0.00 hold 24.7 bad  1.2 mis  5.7  filter-global_kf: -0.185
+  ewma       J 0.148 FA 0.00 FR 0.00 hold  9.9 bad  1.2 mis  5.9  filter-ewma: +0.037
+  ridge      J 0.152 FA 0.00 FR 0.00 hold 10.1 bad  1.2 mis  5.2  filter-ridge: +0.033
+  ridge_var  J 0.156 FA 0.00 FR 0.00 hold 10.4 bad  1.2 mis  4.7  filter-ridge_var: +0.030
+  rls        J 0.179 FA 0.00 FR 1.00 hold 11.1 bad  1.2 mis  5.4  filter-rls: +0.006
+  rls_var    J 0.170 FA 0.00 FR 0.00 hold 11.4 bad  1.2 mis  5.4  filter-rls_var: +0.015
+  gbm_ent    J 0.190 FA 0.00 FR 1.00 hold 11.9 bad  1.2 mis  5.7  filter-gbm_ent: -0.005
+  filter     J 0.185 FA 0.00 FR 0.00 hold 12.3 bad  1.2 mis  4.9
+  filter_api J 0.170 FA 0.00 FR 0.00 hold 11.4 bad  1.2 mis  4.7  filter-filter_api: +0.015
+  filter_exc J 0.196 FA 0.00 FR 0.00 hold 13.1 bad  1.2 mis  4.9  filter-filter_exc: -0.011
+== imp W k=4 rho=0.5
+  none       J 0.339 FA 0.00 FR 0.00 hold 22.6 bad  1.0 mis  0.1  filter-none: -0.191 [-0.204,-0.179] 20/20 (-56%)
+  global_kf  J 0.257 FA 0.00 FR 0.00 hold 17.1 bad  1.0 mis  2.2  filter-global_kf: -0.109 [-0.123,-0.096] 20/20 (-43%)
+  ewma       J 0.148 FA 0.00 FR 0.00 hold  9.9 bad  1.0 mis  2.6  filter-ewma: -0.000 [-0.006,+0.006] 8/20 (-0%)
+  ridge      J 0.148 FA 0.00 FR 0.00 hold  9.9 bad  1.0 mis  3.4  filter-ridge: -0.000 [-0.005,+0.004] 7/20 (-0%)
+  ridge_var  J 0.150 FA 0.00 FR 0.00 hold 10.0 bad  1.0 mis  2.8  filter-ridge_var: -0.002 [-0.006,+0.002] 6/20 (-1%)
+  rls        J 0.144 FA 0.00 FR 0.00 hold  9.6 bad  1.0 mis  3.7  filter-rls: +0.004 [+0.001,+0.006] 0/20 (+2%)
+  rls_var    J 0.146 FA 0.00 FR 0.00 hold  9.8 bad  1.0 mis  3.4  filter-rls_var: +0.001 [-0.001,+0.003] 3/20 (+1%)
+  gbm_ent    J 0.146 FA 0.00 FR 0.00 hold  9.7 bad  1.0 mis  4.0  filter-gbm_ent: +0.002 [-0.002,+0.005] 5/20 (+1%)
+  filter     J 0.148 FA 0.00 FR 0.00 hold  9.8 bad  1.0 mis  3.5
+  filter_api J 0.145 FA 0.00 FR 0.00 hold  9.7 bad  1.0 mis  3.2  filter-filter_api: +0.002 [-0.001,+0.006] 1/20 (+2%)
+  filter_exc J 0.154 FA 0.00 FR 0.00 hold 10.3 bad  1.0 mis  3.1  filter-filter_exc: -0.006 [-0.009,-0.004] 17/20 (-4%)
+== imp W k=4 rho=0.2
+  none       J 0.345 FA 0.00 FR 0.00 hold 23.0 bad  1.0 mis  0.6  filter-none: -0.202 [-0.222,-0.183] 20/20 (-59%)
+  global_kf  J 0.256 FA 0.00 FR 0.00 hold 17.1 bad  1.0 mis  1.6  filter-global_kf: -0.113 [-0.134,-0.091] 20/20 (-44%)
+  ewma       J 0.146 FA 0.00 FR 0.00 hold  9.8 bad  1.0 mis  2.7  filter-ewma: -0.004 [-0.009,+0.002] 8/20 (-2%)
+  ridge      J 0.142 FA 0.00 FR 0.00 hold  9.5 bad  1.0 mis  3.5  filter-ridge: +0.001 [-0.002,+0.003] 2/20 (+1%)
+  ridge_var  J 0.142 FA 0.00 FR 0.00 hold  9.5 bad  1.0 mis  3.1  filter-ridge_var: +0.001 [-0.001,+0.003] 3/20 (+1%)
+  rls        J 0.142 FA 0.00 FR 0.05 hold  9.4 bad  1.0 mis  3.9  filter-rls: +0.001 [-0.001,+0.004] 3/20 (+1%)
+  rls_var    J 0.143 FA 0.00 FR 0.00 hold  9.6 bad  1.0 mis  4.0  filter-rls_var: -0.000 [-0.002,+0.001] 4/20 (-0%)
+  gbm_ent    J 0.142 FA 0.00 FR 0.00 hold  9.5 bad  1.0 mis  4.0  filter-gbm_ent: +0.001 [-0.002,+0.003] 3/20 (+1%)
+  filter     J 0.143 FA 0.00 FR 0.00 hold  9.5 bad  1.0 mis  4.1
+  filter_api J 0.143 FA 0.00 FR 0.00 hold  9.5 bad  1.0 mis  3.6  filter-filter_api: +0.000 [-0.002,+0.003] 2/20 (+0%)
+  filter_exc J 0.144 FA 0.00 FR 0.00 hold  9.6 bad  1.0 mis  4.0  filter-filter_exc: -0.001 [-0.003,+0.000] 6/20 (-1%)
+== imp W k=4 rho=1
+  none       J 0.267 FA 0.00 FR 0.00 hold 17.8 bad  1.0 mis  4.0  filter-none: -0.126
+  global_kf  J 0.256 FA 0.00 FR 0.00 hold 17.0 bad  1.0 mis  5.7  filter-global_kf: -0.115
+  ewma       J 0.107 FA 0.00 FR 0.00 hold  7.2 bad  1.0 mis  5.9  filter-ewma: +0.033
+  ridge      J 0.137 FA 0.00 FR 0.00 hold  9.1 bad  1.0 mis  5.2  filter-ridge: +0.004
+  ridge_var  J 0.137 FA 0.00 FR 0.00 hold  9.1 bad  1.0 mis  4.7  filter-ridge_var: +0.004
+  rls        J 0.137 FA 0.00 FR 0.00 hold  9.1 bad  1.0 mis  5.4  filter-rls: +0.004
+  rls_var    J 0.137 FA 0.00 FR 0.00 hold  9.1 bad  1.0 mis  5.4  filter-rls_var: +0.004
+  gbm_ent    J 0.137 FA 0.00 FR 0.00 hold  9.1 bad  1.0 mis  5.7  filter-gbm_ent: +0.004
+  filter     J 0.141 FA 0.00 FR 0.00 hold  9.4 bad  1.0 mis  4.9
+  filter_api J 0.144 FA 0.00 FR 0.00 hold  9.6 bad  1.0 mis  4.7  filter-filter_api: -0.004
+  filter_exc J 0.141 FA 0.00 FR 0.00 hold  9.4 bad  1.0 mis  4.9  filter-filter_exc: +0.000
+== dis S k=3 rho=0.5
+  none       J 0.877 FA 0.10 FR 0.00 hold 57.7 bad  0.5 mis  4.6  filter-none: -0.289 [-0.336,-0.243] 20/20 (-33%)
+  global_kf  J 0.731 FA 0.85 FR 0.00 hold 41.8 bad  0.5 mis  4.5  filter-global_kf: -0.144 [-0.173,-0.114] 20/20 (-20%)
+  ewma       J 0.574 FA 0.20 FR 0.00 hold 36.6 bad  0.5 mis  4.7  filter-ewma: +0.014 [-0.012,+0.040] 9/20 (+2%)
+  ridge      J 0.730 FA 0.85 FR 0.00 hold 41.6 bad  0.5 mis  4.8  filter-ridge: -0.142 [-0.182,-0.101] 19/20 (-19%)
+  ridge_var  J 0.736 FA 0.95 FR 0.00 hold 41.2 bad  0.5 mis  4.8  filter-ridge_var: -0.148 [-0.186,-0.110] 18/20 (-20%)
+  rls        J 0.587 FA 0.30 FR 0.00 hold 36.7 bad  0.5 mis  4.8  filter-rls: +0.000 [-0.020,+0.021] 10/20 (+0%)
+  rls_var    J 0.568 FA 0.10 FR 0.00 hold 37.0 bad  0.5 mis  4.7  filter-rls_var: +0.020 [-0.003,+0.042] 10/20 (+3%)
+  gbm_ent    J 0.683 FA 1.20 FR 0.00 hold 35.6 bad  0.5 mis  5.0  filter-gbm_ent: -0.095 [-0.154,-0.036] 14/20 (-14%)
+  filter     J 0.588 FA 0.30 FR 0.00 hold 36.7 bad  0.5 mis  4.8
+  filter_api J 0.712 FA 1.30 FR 0.00 hold 36.8 bad  0.5 mis  4.8  filter-filter_api: -0.125 [-0.156,-0.093] 19/20 (-17%)
+  filter_exc J 0.598 FA 0.30 FR 0.00 hold 37.4 bad  0.5 mis  4.8  filter-filter_exc: -0.010 [-0.031,+0.011] 14/20 (-2%)
+== dis S k=3 rho=0.2
+  none       J 0.702 FA 0.85 FR 0.00 hold 39.8 bad  0.5 mis  6.4  filter-none: -0.111 [-0.174,-0.049] 16/20 (-16%)
+  global_kf  J 0.673 FA 1.45 FR 0.00 hold 33.0 bad  0.5 mis  6.4  filter-global_kf: -0.082 [-0.142,-0.023] 16/20 (-12%)
+  ewma       J 0.595 FA 1.15 FR 0.00 hold 30.2 bad  0.5 mis  6.2  filter-ewma: -0.005 [-0.040,+0.031] 13/20 (-1%)
+  ridge      J 0.695 FA 1.70 FR 0.00 hold 32.3 bad  0.5 mis  6.8  filter-ridge: -0.104 [-0.156,-0.051] 17/20 (-15%)
+  ridge_var  J 0.694 FA 1.80 FR 0.00 hold 31.4 bad  0.5 mis  6.7  filter-ridge_var: -0.103 [-0.160,-0.045] 16/20 (-15%)
+  rls        J 0.603 FA 1.15 FR 0.00 hold 30.7 bad  0.5 mis  6.2  filter-rls: -0.012 [-0.044,+0.020] 12/20 (-2%)
+  rls_var    J 0.551 FA 0.95 FR 0.00 hold 28.9 bad  0.5 mis  6.1  filter-rls_var: +0.040 [-0.003,+0.083] 8/20 (+7%)
+  gbm_ent    J 0.675 FA 1.55 FR 0.00 hold 32.3 bad  0.5 mis  5.9  filter-gbm_ent: -0.084 [-0.151,-0.018] 14/20 (-12%)
+  filter     J 0.591 FA 1.50 FR 0.00 hold 27.0 bad  0.5 mis  6.2
+  filter_api J 0.671 FA 1.85 FR 0.00 hold 29.5 bad  0.5 mis  6.4  filter-filter_api: -0.080 [-0.134,-0.027] 16/20 (-12%)
+  filter_exc J 0.582 FA 1.25 FR 0.00 hold 28.5 bad  0.5 mis  6.4  filter-filter_exc: +0.009 [-0.025,+0.044] 9/20 (+2%)
+== dis S k=3 rho=1
+  none       J 0.859 FA 0.00 FR 0.00 hold 57.3 bad  0.5 mis  4.4  filter-none: -0.319
+  global_kf  J 0.747 FA 2.00 FR 0.00 hold 33.3 bad  0.5 mis  4.9  filter-global_kf: -0.206
+  ewma       J 0.585 FA 0.00 FR 0.00 hold 39.0 bad  0.5 mis  4.7  filter-ewma: -0.044
+  ridge      J 0.802 FA 2.00 FR 0.00 hold 37.0 bad  0.5 mis  4.7  filter-ridge: -0.262
+  ridge_var  J 0.795 FA 2.00 FR 0.00 hold 36.5 bad  0.5 mis  4.4  filter-ridge_var: -0.254
+  rls        J 0.657 FA 1.00 FR 0.00 hold 35.6 bad  0.5 mis  5.2  filter-rls: -0.116
+  rls_var    J 0.552 FA 0.00 FR 0.00 hold 36.8 bad  0.5 mis  4.2  filter-rls_var: -0.011
+  gbm_ent    J 0.668 FA 1.00 FR 0.00 hold 36.3 bad  0.5 mis  4.4  filter-gbm_ent: -0.127
+  filter     J 0.541 FA 0.00 FR 0.00 hold 36.0 bad  0.5 mis  4.7
+  filter_api J 0.758 FA 2.00 FR 0.00 hold 34.1 bad  0.5 mis  4.9  filter-filter_api: -0.217
+  filter_exc J 0.570 FA 0.00 FR 0.00 hold 38.0 bad  0.5 mis  4.7  filter-filter_exc: -0.030
+== dis S k=4 rho=0.5
+  none       J 0.305 FA 0.00 FR 0.00 hold 20.3 bad  0.0 mis  4.6  filter-none: -0.115 [-0.145,-0.085] 20/20 (-38%)
+  global_kf  J 0.138 FA 0.00 FR 0.00 hold  9.2 bad  0.0 mis  4.5  filter-global_kf: +0.051 [+0.025,+0.078] 5/20 (+37%)
+  ewma       J 0.189 FA 0.00 FR 0.00 hold 12.6 bad  0.0 mis  4.7  filter-ewma: +0.000 [-0.012,+0.013] 7/20 (+0%)
+  ridge      J 0.238 FA 0.00 FR 0.00 hold 15.9 bad  0.0 mis  4.8  filter-ridge: -0.048 [-0.080,-0.017] 14/20 (-20%)
+  ridge_var  J 0.203 FA 0.00 FR 0.00 hold 13.5 bad  0.0 mis  4.8  filter-ridge_var: -0.014 [-0.049,+0.022] 9/20 (-7%)
+  rls        J 0.222 FA 0.00 FR 0.00 hold 14.8 bad  0.0 mis  4.8  filter-rls: -0.032 [-0.051,-0.013] 17/20 (-15%)
+  rls_var    J 0.176 FA 0.00 FR 0.00 hold 11.7 bad  0.0 mis  4.7  filter-rls_var: +0.014 [+0.002,+0.026] 6/20 (+8%)
+  gbm_ent    J 0.166 FA 0.00 FR 0.00 hold 11.1 bad  0.0 mis  5.0  filter-gbm_ent: +0.023 [-0.025,+0.072] 8/20 (+14%)
+  filter     J 0.190 FA 0.00 FR 0.00 hold 12.6 bad  0.0 mis  4.8
+  filter_api J 0.168 FA 0.00 FR 0.00 hold 11.2 bad  0.0 mis  4.8  filter-filter_api: +0.022 [-0.004,+0.047] 5/20 (+13%)
+  filter_exc J 0.207 FA 0.00 FR 0.00 hold 13.8 bad  0.0 mis  4.8  filter-filter_exc: -0.017 [-0.028,-0.006] 15/20 (-8%)
+== dis S k=4 rho=0.2
+  none       J 0.098 FA 0.00 FR 0.00 hold  6.5 bad  0.0 mis  6.4  filter-none: -0.038 [-0.077,+0.001] 10/20 (-38%)
+  global_kf  J 0.053 FA 0.00 FR 0.00 hold  3.5 bad  0.0 mis  6.4  filter-global_kf: +0.007 [-0.014,+0.029] 6/20 (+14%)
+  ewma       J 0.064 FA 0.00 FR 0.00 hold  4.3 bad  0.0 mis  6.2  filter-ewma: -0.004 [-0.015,+0.008] 10/20 (-6%)
+  ridge      J 0.088 FA 0.00 FR 0.00 hold  5.8 bad  0.0 mis  6.8  filter-ridge: -0.027 [-0.058,+0.004] 12/20 (-31%)
+  ridge_var  J 0.067 FA 0.00 FR 0.00 hold  4.5 bad  0.0 mis  6.7  filter-ridge_var: -0.007 [-0.033,+0.020] 7/20 (-10%)
+  rls        J 0.104 FA 0.00 FR 0.00 hold  6.9 bad  0.0 mis  6.2  filter-rls: -0.044 [-0.061,-0.026] 19/20 (-42%)
+  rls_var    J 0.072 FA 0.00 FR 0.00 hold  4.8 bad  0.0 mis  6.1  filter-rls_var: -0.011 [-0.025,+0.003] 12/20 (-16%)
+  gbm_ent    J 0.119 FA 0.00 FR 0.00 hold  8.0 bad  0.0 mis  5.9  filter-gbm_ent: -0.059 [-0.097,-0.022] 14/20 (-49%)
+  filter     J 0.060 FA 0.00 FR 0.00 hold  4.0 bad  0.0 mis  6.2
+  filter_api J 0.064 FA 0.00 FR 0.00 hold  4.2 bad  0.0 mis  6.4  filter-filter_api: -0.003 [-0.019,+0.012] 11/20 (-5%)
+  filter_exc J 0.066 FA 0.00 FR 0.00 hold  4.4 bad  0.0 mis  6.4  filter-filter_exc: -0.006 [-0.014,+0.002] 11/20 (-9%)
+== dis S k=4 rho=1
+  none       J 0.348 FA 0.00 FR 0.00 hold 23.2 bad  0.0 mis  4.4  filter-none: -0.152
+  global_kf  J 0.081 FA 0.00 FR 0.00 hold  5.4 bad  0.0 mis  4.9  filter-global_kf: +0.115
+  ewma       J 0.207 FA 0.00 FR 0.00 hold 13.8 bad  0.0 mis  4.7  filter-ewma: -0.011
+  ridge      J 0.222 FA 0.00 FR 0.00 hold 14.8 bad  0.0 mis  4.7  filter-ridge: -0.026
+  ridge_var  J 0.189 FA 0.00 FR 0.00 hold 12.6 bad  0.0 mis  4.4  filter-ridge_var: +0.007
+  rls        J 0.222 FA 0.00 FR 0.00 hold 14.8 bad  0.0 mis  5.2  filter-rls: -0.026
+  rls_var    J 0.156 FA 0.00 FR 0.00 hold 10.4 bad  0.0 mis  4.2  filter-rls_var: +0.041
+  gbm_ent    J 0.241 FA 0.00 FR 0.00 hold 16.0 bad  0.0 mis  4.4  filter-gbm_ent: -0.044
+  filter     J 0.196 FA 0.00 FR 0.00 hold 13.1 bad  0.0 mis  4.7
+  filter_api J 0.156 FA 0.00 FR 0.00 hold 10.4 bad  0.0 mis  4.9  filter-filter_api: +0.041
+  filter_exc J 0.222 FA 0.00 FR 0.00 hold 14.8 bad  0.0 mis  4.7  filter-filter_exc: -0.026
+== dis W k=3 rho=0.5
+  none       J 1.048 FA 0.10 FR 0.00 hold 69.0 bad  0.5 mis  4.6  filter-none: -0.392 [-0.431,-0.354] 20/20 (-37%)
+  global_kf  J 0.724 FA 1.55 FR 0.00 hold 35.5 bad  0.5 mis  4.5  filter-global_kf: -0.068 [-0.118,-0.019] 16/20 (-9%)
+  ewma       J 0.644 FA 0.85 FR 0.00 hold 35.9 bad  0.5 mis  4.9  filter-ewma: +0.012 [-0.022,+0.046] 7/20 (+2%)
+  ridge      J 0.828 FA 1.20 FR 0.00 hold 45.3 bad  0.5 mis  4.8  filter-ridge: -0.172 [-0.222,-0.123] 20/20 (-21%)
+  ridge_var  J 0.817 FA 1.10 FR 0.00 hold 45.4 bad  0.5 mis  4.7  filter-ridge_var: -0.161 [-0.213,-0.109] 18/20 (-20%)
+  rls        J 0.670 FA 0.95 FR 0.00 hold 36.8 bad  0.5 mis  5.0  filter-rls: -0.014 [-0.045,+0.017] 15/20 (-2%)
+  rls_var    J 0.646 FA 0.80 FR 0.00 hold 36.5 bad  0.5 mis  5.1  filter-rls_var: +0.010 [-0.022,+0.042] 12/20 (+2%)
+  gbm_ent    J 0.690 FA 1.55 FR 0.00 hold 33.2 bad  0.5 mis  5.3  filter-gbm_ent: -0.034 [-0.095,+0.027] 10/20 (-5%)
+  filter     J 0.656 FA 1.00 FR 0.00 hold 35.5 bad  0.5 mis  5.0
+  filter_api J 0.754 FA 1.50 FR 0.00 hold 37.9 bad  0.5 mis  4.8  filter-filter_api: -0.098 [-0.126,-0.070] 19/20 (-13%)
+  filter_exc J 0.667 FA 0.95 FR 0.00 hold 36.7 bad  0.5 mis  5.2  filter-filter_exc: -0.012 [-0.032,+0.009] 11/20 (-2%)
+== dis W k=3 rho=0.2
+  none       J 0.846 FA 0.45 FR 0.00 hold 52.7 bad  0.5 mis  6.5  filter-none: -0.274 [-0.335,-0.213] 20/20 (-32%)
+  global_kf  J 0.754 FA 1.80 FR 0.00 hold 35.4 bad  0.5 mis  5.1  filter-global_kf: -0.181 [-0.241,-0.122] 18/20 (-24%)
+  ewma       J 0.618 FA 1.30 FR 0.00 hold 30.5 bad  0.5 mis  5.1  filter-ewma: -0.046 [-0.081,-0.011] 11/20 (-7%)
+  ridge      J 0.721 FA 1.65 FR 0.00 hold 34.5 bad  0.5 mis  5.5  filter-ridge: -0.148 [-0.203,-0.094] 18/20 (-21%)
+  ridge_var  J 0.689 FA 1.65 FR 0.00 hold 32.4 bad  0.5 mis  5.6  filter-ridge_var: -0.117 [-0.170,-0.065] 17/20 (-17%)
+  rls        J 0.614 FA 1.30 FR 0.00 hold 30.2 bad  0.5 mis  5.0  filter-rls: -0.042 [-0.071,-0.013] 15/20 (-7%)
+  rls_var    J 0.590 FA 1.45 FR 0.00 hold 27.4 bad  0.5 mis  5.3  filter-rls_var: -0.017 [-0.032,-0.002] 15/20 (-3%)
+  gbm_ent    J 0.652 FA 1.85 FR 0.00 hold 28.3 bad  0.5 mis  5.4  filter-gbm_ent: -0.080 [-0.145,-0.016] 15/20 (-12%)
+  filter     J 0.572 FA 1.55 FR 0.00 hold 25.4 bad  0.5 mis  5.3
+  filter_api J 0.702 FA 1.70 FR 0.00 hold 32.8 bad  0.5 mis  5.2  filter-filter_api: -0.130 [-0.177,-0.083] 17/20 (-19%)
+  filter_exc J 0.587 FA 1.60 FR 0.00 hold 26.0 bad  0.5 mis  5.2  filter-filter_exc: -0.015 [-0.028,-0.001] 13/20 (-3%)
+== dis W k=3 rho=1
+  none       J 1.048 FA 0.00 FR 0.00 hold 69.9 bad  0.5 mis  4.2  filter-none: -0.380
+  global_kf  J 0.628 FA 2.00 FR 0.00 hold 25.4 bad  0.5 mis  4.7  filter-global_kf: +0.040
+  ewma       J 0.672 FA 1.00 FR 0.00 hold 36.5 bad  0.5 mis  5.4  filter-ewma: -0.004
+  ridge      J 0.865 FA 2.00 FR 0.00 hold 41.2 bad  0.5 mis  4.4  filter-ridge: -0.198
+  ridge_var  J 0.851 FA 2.00 FR 0.00 hold 40.2 bad  0.5 mis  4.4  filter-ridge_var: -0.183
+  rls        J 0.709 FA 1.00 FR 0.00 hold 39.0 bad  0.5 mis  4.4  filter-rls: -0.041
+  rls_var    J 0.705 FA 1.00 FR 0.00 hold 38.8 bad  0.5 mis  4.9  filter-rls_var: -0.037
+  gbm_ent    J 0.616 FA 1.00 FR 0.00 hold 32.8 bad  0.5 mis  4.4  filter-gbm_ent: +0.052
+  filter     J 0.668 FA 1.00 FR 0.00 hold 36.3 bad  0.5 mis  4.7
+  filter_api J 0.795 FA 2.00 FR 0.00 hold 36.5 bad  0.5 mis  4.0  filter-filter_api: -0.127
+  filter_exc J 0.701 FA 1.00 FR 0.00 hold 38.5 bad  0.5 mis  4.9  filter-filter_exc: -0.033
+== dis W k=4 rho=0.5
+  none       J 0.426 FA 0.00 FR 0.00 hold 28.4 bad  0.0 mis  4.6  filter-none: -0.337 [-0.397,-0.278] 20/20 (-79%)
+  global_kf  J 0.049 FA 0.00 FR 0.00 hold  3.2 bad  0.0 mis  4.5  filter-global_kf: +0.041 [+0.016,+0.065] 3/20 (+83%)
+  ewma       J 0.091 FA 0.00 FR 0.00 hold  6.0 bad  0.0 mis  4.9  filter-ewma: -0.001 [-0.021,+0.018] 9/20 (-2%)
+  ridge      J 0.178 FA 0.00 FR 0.00 hold 11.9 bad  0.0 mis  4.8  filter-ridge: -0.089 [-0.141,-0.037] 15/20 (-50%)
+  ridge_var  J 0.179 FA 0.00 FR 0.00 hold 11.9 bad  0.0 mis  4.7  filter-ridge_var: -0.089 [-0.139,-0.039] 14/20 (-50%)
+  rls        J 0.107 FA 0.00 FR 0.00 hold  7.1 bad  0.0 mis  5.0  filter-rls: -0.018 [-0.030,-0.006] 15/20 (-17%)
+  rls_var    J 0.095 FA 0.00 FR 0.00 hold  6.3 bad  0.0 mis  5.1  filter-rls_var: -0.006 [-0.016,+0.004] 12/20 (-6%)
+  gbm_ent    J 0.121 FA 0.00 FR 0.00 hold  8.1 bad  0.0 mis  5.3  filter-gbm_ent: -0.032 [-0.068,+0.004] 12/20 (-26%)
+  filter     J 0.089 FA 0.00 FR 0.00 hold  6.0 bad  0.0 mis  5.0
+  filter_api J 0.108 FA 0.00 FR 0.00 hold  7.2 bad  0.0 mis  4.8  filter-filter_api: -0.019 [-0.046,+0.008] 11/20 (-18%)
+  filter_exc J 0.102 FA 0.00 FR 0.00 hold  6.8 bad  0.0 mis  5.2  filter-filter_exc: -0.013 [-0.025,-0.002] 15/20 (-13%)
+== dis W k=4 rho=0.2
+  none       J 0.165 FA 0.00 FR 0.00 hold 11.0 bad  0.0 mis  6.5  filter-none: -0.133 [-0.187,-0.079] 19/20 (-81%)
+  global_kf  J 0.036 FA 0.00 FR 0.00 hold  2.4 bad  0.0 mis  5.1  filter-global_kf: -0.005 [-0.018,+0.008] 10/20 (-13%)
+  ewma       J 0.040 FA 0.00 FR 0.00 hold  2.6 bad  0.0 mis  5.1  filter-ewma: -0.008 [-0.015,-0.001] 13/20 (-20%)
+  ridge      J 0.075 FA 0.00 FR 0.00 hold  5.0 bad  0.0 mis  5.5  filter-ridge: -0.044 [-0.074,-0.013] 14/20 (-58%)
+  ridge_var  J 0.064 FA 0.00 FR 0.00 hold  4.3 bad  0.0 mis  5.6  filter-ridge_var: -0.033 [-0.060,-0.005] 12/20 (-51%)
+  rls        J 0.051 FA 0.00 FR 0.00 hold  3.4 bad  0.0 mis  5.0  filter-rls: -0.019 [-0.028,-0.010] 18/20 (-38%)
+  rls_var    J 0.039 FA 0.00 FR 0.00 hold  2.6 bad  0.0 mis  5.3  filter-rls_var: -0.008 [-0.014,-0.001] 9/20 (-19%)
+  gbm_ent    J 0.077 FA 0.00 FR 0.00 hold  5.2 bad  0.0 mis  5.4  filter-gbm_ent: -0.046 [-0.080,-0.011] 17/20 (-59%)
+  filter     J 0.032 FA 0.00 FR 0.00 hold  2.1 bad  0.0 mis  5.3
+  filter_api J 0.053 FA 0.00 FR 0.00 hold  3.5 bad  0.0 mis  5.2  filter-filter_api: -0.021 [-0.038,-0.004] 15/20 (-40%)
+  filter_exc J 0.034 FA 0.00 FR 0.00 hold  2.2 bad  0.0 mis  5.2  filter-filter_exc: -0.002 [-0.006,+0.002] 7/20 (-6%)
+== dis W k=4 rho=1
+  none       J 0.496 FA 0.00 FR 0.00 hold 33.1 bad  0.0 mis  4.2  filter-none: -0.411
+  global_kf  J 0.026 FA 0.00 FR 0.00 hold  1.7 bad  0.0 mis  4.7  filter-global_kf: +0.059
+  ewma       J 0.089 FA 0.00 FR 0.00 hold  5.9 bad  0.0 mis  5.4  filter-ewma: -0.004
+  ridge      J 0.181 FA 0.00 FR 0.00 hold 12.1 bad  0.0 mis  4.4  filter-ridge: -0.096
+  ridge_var  J 0.170 FA 0.00 FR 0.00 hold 11.4 bad  0.0 mis  4.4  filter-ridge_var: -0.085
+  rls        J 0.104 FA 0.00 FR 0.00 hold  6.9 bad  0.0 mis  4.4  filter-rls: -0.019
+  rls_var    J 0.111 FA 0.00 FR 0.00 hold  7.4 bad  0.0 mis  4.9  filter-rls_var: -0.026
+  gbm_ent    J 0.196 FA 0.00 FR 0.00 hold 13.1 bad  0.0 mis  4.4  filter-gbm_ent: -0.111
+  filter     J 0.085 FA 0.00 FR 0.00 hold  5.7 bad  0.0 mis  4.7
+  filter_api J 0.111 FA 0.00 FR 0.00 hold  7.4 bad  0.0 mis  4.0  filter-filter_api: -0.026
+  filter_exc J 0.100 FA 0.00 FR 0.00 hold  6.7 bad  0.0 mis  4.9  filter-filter_exc: -0.015

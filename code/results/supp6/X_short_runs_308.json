@@ -1,0 +1,87 @@
+{
+ "part": "X",
+ "regime": "short_runs",
+ "seed": 308,
+ "rows": [
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.005,
+   "arm": "static_ro",
+   "calls": 0,
+   "cost": 1.04,
+   "FA": 0,
+   "FR": 0,
+   "hold": 69.33333333333334,
+   "acc": 30.666666666666664,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.005,
+   "arm": "final_ro",
+   "calls": 0,
+   "cost": 0.37046666666666667,
+   "FA": 0,
+   "FR": 0,
+   "hold": 24.57777777777778,
+   "acc": 75.42222222222222,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.005,
+   "arm": "final_voi",
+   "calls": 1,
+   "cost": 0.3705333333333334,
+   "FA": 0,
+   "FR": 0,
+   "hold": 24.57777777777778,
+   "acc": 75.42222222222222,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.015,
+   "arm": "static_ro",
+   "calls": 0,
+   "cost": 1.04,
+   "FA": 0,
+   "FR": 0,
+   "hold": 69.33333333333334,
+   "acc": 30.666666666666664,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.015,
+   "arm": "final_ro",
+   "calls": 0,
+   "cost": 0.37046666666666667,
+   "FA": 0,
+   "FR": 0,
+   "hold": 24.57777777777778,
+   "acc": 75.42222222222222,
+   "n": 4500
+  },
+  {
+   "regime": "short_runs",
+   "seed": 308,
+   "quota": 0.015,
+   "arm": "final_voi",
+   "calls": 3,
+   "cost": 0.37066666666666664,
+   "FA": 0,
+   "FR": 0,
+   "hold": 24.57777777777778,
+   "acc": 75.42222222222222,
+   "n": 4500
+  }
+ ],
+ "task": "X_short_runs_308",
+ "wall_s": 539.1735138329968
+}

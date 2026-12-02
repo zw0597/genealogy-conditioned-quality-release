@@ -1,0 +1,40 @@
+{
+ "part": "U",
+ "seed": 124,
+ "plant": "Mall",
+ "variant": "static_aci",
+ "par": null,
+ "m": {
+  "n": 11700,
+  "bad": 4.854700854700854,
+  "acc": 56.64102564102564,
+  "rej": 0.10256410256410256,
+  "hold": 43.256410256410255,
+  "FA": 0,
+  "FR": 0,
+  "FA_ppm": 0.0,
+  "escape_ppm": 0.0,
+  "FRR": 0.0,
+  "esc": 0.10256410256410256,
+  "miss": 0.0,
+  "cost": 0.6491538461538462,
+  "cost_q": 0.6488461538461539,
+  "dec_yield": 100.0,
+  "lat_mean": 0.06723408333291987,
+  "lat_p95": 95.45248104295021,
+  "miscov": 2.4706867671691795,
+  "calls": 12,
+  "audits": 0,
+  "refresh_decisions": [],
+  "miscov_ro": 2.4706867671691795,
+  "miscov_ro_ambiguous": 1.2096774193548387,
+  "n_ambiguous_gauged": 992,
+  "lpd": 7.89533196473968,
+  "miscov_by_stratum": {
+   "0": 2.4706867671691795
+  },
+  "forced": 0
+ },
+ "task": "U_Mall_static_aci_s124",
+ "wall_s": 9.28328566699929
+}

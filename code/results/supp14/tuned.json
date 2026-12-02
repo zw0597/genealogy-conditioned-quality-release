@@ -1,0 +1,1 @@
+{"none": null, "global_kf": 1.0, "ewma": [0.005, 0.02], "ridge": 10.0, "ridge_var": 3.0, "rls": [0.999, 0.1], "rls_var": [0.999, 0.1], "filter": [0.5, 1.0]}
