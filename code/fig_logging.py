@@ -1,4 +1,4 @@
-"""Read-only logging helpers for the JPC figures (figures_jpc.py).
+"""Read-only logging helpers for the manuscript figures (figures_main.py).
 
 Nothing here changes a computation or a random stream: the logging filter is a subclass of
 twin_ops.DecompKF whose methods call the parent implementation unchanged and only copy the

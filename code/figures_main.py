@@ -1,7 +1,7 @@
 """Data figures of paper A in the Journal of Process Control style (F3, F4, F5, F6, F7, F8, F9).
 
-usage (from this folder):  OMP_NUM_THREADS=1 python figures_jpc.py F3 F4 F5 F6 F7 F8 F9
-PDFs go to $FIG_OUT (default code/figs_jpc/), 200-dpi PNG previews to $FIG_PREVIEW.
+usage (from this folder):  OMP_NUM_THREADS=1 python figures_main.py F3 F4 F5 F6 F7 F8 F9
+PDFs go to $FIG_OUT (default code/figs_main/), 200-dpi PNG previews to $FIG_PREVIEW.
 
 Provenance. F5, F6, F8, F9 restate published comparisons: every plotted number is recomputed from the
 per-seed result files with the same estimator as the table generator (tables_supp8.py, tables_supp15.py,
@@ -10,7 +10,7 @@ F3 and F7 are illustrative re-runs of one evaluation seed with the existing code
 re-run's cost per part/wafer is compared with the stored per-seed result and the figure is not written if
 they differ. F4 redraws fig6_backfeeding.pdf (figures.py, fig6) from the same stored runs with the same
 expressions (the plotted arrays are asserted to equal those computed with figures.roll). No existing code
-or result file is modified; logging is read-only (jpc_logging.py).
+or result file is modified; logging is read-only (fig_logging.py).
 
 Style: plain process-control figure style (full box, inward ticks, Times 8 pt, black/grey, one accent colour
 for the proposed estimator and a second one only where a second method must be distinguished).
@@ -36,8 +36,8 @@ from scipy.stats import t as tdist, chi2
 HERE = Path(__file__).resolve().parent
 os.chdir(HERE)
 PAPER = Path(os.environ.get("TAB_DIR", HERE / "tables_tex"))
-FIGS = Path(os.environ.get("FIG_OUT", HERE / "figs_jpc"))
-PREV = Path(os.environ.get("FIG_PREVIEW", HERE / "figs_jpc" / "preview"))
+FIGS = Path(os.environ.get("FIG_OUT", HERE / "figs_main"))
+PREV = Path(os.environ.get("FIG_PREVIEW", HERE / "figs_main" / "preview"))
 FIGS.mkdir(parents=True, exist_ok=True); PREV.mkdir(parents=True, exist_ok=True)
 
 MM = 1 / 25.4
@@ -71,7 +71,7 @@ UM = "µm"
 
 
 def save(fig, k, name):
-    pdf = FIGS / ("jpc_F%d_%s.pdf" % (k, name)); png = PREV / ("jpc_F%d_%s.png" % (k, name))
+    pdf = FIGS / ("main_F%d_%s.pdf" % (k, name)); png = PREV / ("main_F%d_%s.png" % (k, name))
     fig.savefig(pdf); fig.savefig(png, dpi=200)
     plt.close(fig); print("wrote", pdf, "and", png)
 
@@ -96,9 +96,9 @@ def check_in(s, text, what):
 
 
 def _cached(key, fn):
-    """Development cache for the slow illustrative re-runs (JPC_CACHE=1). The final figures are made without it,
+    """Development cache for the slow illustrative re-runs (FIG_CACHE=1). The final figures are made without it,
     so the identity checks inside fn always run for the files that are written to the paper folder."""
-    if os.environ.get("JPC_CACHE") != "1":
+    if os.environ.get("FIG_CACHE") != "1":
         return fn()
     p = PREV / ("_cache_%s.pkl" % key)
     if p.exists():
@@ -110,7 +110,7 @@ def _cached(key, fn):
 def _F3_data():
     import cie_supplement6 as S6
     import twin_ops as twin
-    from jpc_logging import logging_filter
+    from fig_logging import logging_filter
     seed = 101
     S6.costs(); L = S6.dev_line()
     with logging_filter() as log:
@@ -351,7 +351,7 @@ def F5():
     plants = [("M0", "released plant", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.25),
               ("Mall", "interaction, drift", dict(marker="s", ms=3.0, mfc="w", mec="k"), 0.0),
               ("M4", "non-additive", dict(marker="^", ms=3.5, mfc="w", mec="k"), 0.25)]
-    fig = plt.figure(figsize=(W1, 64 * MM))
+    fig = plt.figure(figsize=(W1, 60 * MM))
     ax = fig.add_axes([0.305, 0.135, 0.665, 0.835])
     for r, (v, lab) in enumerate(rows):
         for pl, pn, mk, off in plants:
