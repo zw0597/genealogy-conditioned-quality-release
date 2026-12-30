@@ -1,0 +1,21 @@
+{
+ "part": "D",
+ "seed": 164,
+ "drift": "fast_strong",
+ "delay": 10,
+ "arm": "approx",
+ "m": {
+  "cost": 0.32897435897435895,
+  "FA": 0,
+  "FR": 0,
+  "hold": 21.811965811965813,
+  "acc": 77.72649572649573,
+  "esc": 0.13675213675213677,
+  "miscov": 2.5021570319240722,
+  "escape_ppm": 0.0,
+  "n": 11700
+ },
+ "fallback": 0,
+ "task": "D_fast_strong_D10_approx_s164",
+ "wall_s": 5.235709375003353
+}

@@ -14,6 +14,7 @@ Code, pre-specified study protocols and per-run outputs for the manuscript
 | Third-party FE press line (DDACS) | `code/ddacs/` | `code/ddacs/exp8_summary.json` |
 | Measured CMP wafers (PHM 2016) | `code/cmp/` | `code/results/supp14`–`supp17` |
 | Measured pharmaceutical tablet batches | `code/pharma/` | `code/results/supp18` |
+| Delay × drift, audit frequency, heavy tails and abrupt shifts (protocol 25) | `code/cie_supplement25.py`, `code/cie_supplement25_summary.py`, `code/tables_supp25.py`; delay-aware update via `lag_update=True` in `twin_ops.run_gate` | `code/results/supp25`, `code/results/cie_supplement25_summary.json` |
 | Measured TubeBEND and RDDAC records (supplement) | `realdata/`, `code/rddac/`, `cie_measured_transfer.py` | `code/results/cie_measured_*` |
 | Figures of the manuscript (`python figures_main.py F3`…`F9`; checks every plotted number against `code/tables_tex/`) | `code/figures_main.py`, `code/fig_logging.py` | `code/figs_main/` |
 | Further figures of the manuscript (`python figures_more.py F10`…`F14`; testbed, escalation headroom, DDACS, TubeBEND, RDDAC; each checked against the original generator) | `code/figures_more.py` | `code/figs_main/` |

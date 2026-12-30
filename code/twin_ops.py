@@ -120,7 +120,7 @@ class DecompKF:
     def pred(self, z):
         return self.mu @ z, np.einsum("i,kij,j->k", z, self.P, z)
 
-    def update(self, z, r, R):
+    def update(self, z, r, R, nlag=0):
         for k in range(3):
             P = self.P[k]
             if getattr(self, "delta_e", 1.0) < 1.0:          # protocol 16: component discounting of the entity blocks
@@ -130,10 +130,28 @@ class DecompKF:
                 g[:self.o_t] = 1.0; g[self.ie] = 1.0
                 P = P * g[:, None] * g[None, :]
             P = P + np.diag(self.Q * self.sc[k])
+            if nlag > 0:
+                # protocol 25: delay-aware update. The result refers to the state at production time,
+                # n_lag random-walk steps ago; exact for a random walk without intervening observations.
+                Ql = nlag * self.Q * self.sc[k]
+                Pm = P - np.diag(Ql)
+                S = z @ Pm @ z + R[k]
+                if np.all(np.diag(Pm)[self.Q > 0] > 0) and S > R[k]:
+                    K = Pm @ z / S
+                    self.mu[k] = self.mu[k] + K * (r[k] - self.mu[k] @ z)
+                    self.P[k] = P - np.outer(K, z @ Pm)
+                else:
+                    self.n_fallback = getattr(self, "n_fallback", 0) + 1
+                    S = z @ P @ z + R[k] + z @ (Ql * z)
+                    K = P @ z / S
+                    self.mu[k] = self.mu[k] + K * (r[k] - self.mu[k] @ z)
+                    self.P[k] = P - np.outer(K, z @ P)
+                continue
             S = z @ P @ z + R[k]
             K = P @ z / S
             self.mu[k] = self.mu[k] + K * (r[k] - self.mu[k] @ z)
             self.P[k] = P - np.outer(K, z @ P)
+        self.n_upd = getattr(self, "n_upd", 0) + 1
 
     def reset_eps(self, mean, var):
         """After an RO refresh the HF-RO bias of the refreshed channel is re-initialised from the
@@ -473,6 +491,7 @@ def run_gate(L, ro, ro_pred=None, cfg=None):
 
     queue = SolverQueue(c["M"], c["S_mean"], c["S_cv"], S_draw, on_completion) if causal else None
     causal_feedback = []
+    upd_at = np.zeros(N, dtype=int)
     for i in range(n0, N):
         t = L["t"][i]
         if causal:
@@ -492,8 +511,9 @@ def run_gate(L, ro, ro_pred=None, cfg=None):
                 # calibrator keeps seeing the borderline parts that were escalated
                 aci_ros[O["strat"][j]].update(np.max(np.abs(Y[j] - mrj) / srj), qrj)
             if c["kf"]:
-                if ch == 1: kf.update(zd, Y[j] - Yhf[j], MEAS_SD ** 2 + tau2)
-                else: kf.update(zd + ze, Y[j] - ro_mu[j], ro_sd[j] ** 2 + MEAS_SD ** 2 + tau2)
+                nl = (getattr(kf, "n_upd", 0) - upd_at[j] + 1) if c.get("lag_update") else 0
+                if ch == 1: kf.update(zd, Y[j] - Yhf[j], MEAS_SD ** 2 + tau2, **({"nlag": nl} if nl else {}))
+                else: kf.update(zd + ze, Y[j] - ro_mu[j], ro_sd[j] ** 2 + MEAS_SD ** 2 + tau2, **({"nlag": nl} if nl else {}))
             elif corr_box[0] is not None:
                 corr_box[0].update(j, Y[j] - ro_mu[j])
             if c.get("tau", True) and ch == 1:
@@ -649,6 +669,8 @@ def run_gate(L, ro, ro_pred=None, cfg=None):
         O["rg"][i] = (Y[i] - ro_mu[i] - mg) / np.sqrt(ro_sd[i] ** 2 + vg + MEAS_SD ** 2)
         if not causal and c.get("sel_cal", False) and esc and ch == 1:
             meas[i] = True                         # escalated parts are always gauged
+        if meas[i]:
+            upd_at[i] = getattr(kf, "n_upd", 0)
         if causal and meas[i]:
             heappush(causal_feedback, (i + c["delay"], i, zd, ze, mr, sr, qr))
         elif meas[i]:
@@ -699,6 +721,7 @@ def run_gate(L, ro, ro_pred=None, cfg=None):
     O["good"], O["meas"], O["ro_mu_final"], O["ro_sd_final"] = good, meas, ro_mu, ro_sd
     O["aci_ro_trace"], O["aci_hf_trace"] = [a_.trace for a_ in aci_ros], aci_hf.trace
     O["tau2"] = tau2
+    O["kf_fallback"] = int(getattr(kf, "n_fallback", 0))
     O["metrics"] = metrics(O, n0)
     return O
 
