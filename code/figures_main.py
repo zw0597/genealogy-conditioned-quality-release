@@ -345,7 +345,7 @@ def baselines_data():
 def F5():
     B = baselines_data()
     rows = [("static_aci", "Calibration only"), ("global_kf", "Global KF"), ("ewma", "Threaded EWMA"),
-            ("ridge", "Ridge effects model"), ("ridge_slope", "Same-design ridge"), ("ridge_slope_var", "   with pred. variance"),
+            ("ridge", "Ridge random effects"), ("ridge_slope", "Same-design ridge"), ("ridge_slope_var", "   with pred. variance"),
             ("rls", "Same-design RLS"), ("rls_var", "   with pred. variance"), ("contextual_kf", "Contextual KF")]
     # plant encoded by the marker only: filled circle released plant, open square interaction/drift, open triangle non-additive
     plants = [("M0", "reference plant", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.25),
