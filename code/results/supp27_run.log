@@ -1,0 +1,37 @@
+tasks 51
+done 50
+C tuned {'ctx_rw': [0.5, 0.0001], 'rls_cw': [0.999, 0.999, 0.1]}
+tasks 80
+done 50
+tasks 51
+done 50
+U tuned {'ctx_rw': [0.5, 0.001], 'rls_cw': [0.999, 0.999, 1.0]}
+tasks 40
+tasks 204
+done 50
+done 100
+done 150
+done 200
+T tuned {'imp_S_ctx_rw': [0.5, 0.0001], 'imp_S_rls_cw': [0.999, 1.0, 0.1], 'imp_W_ctx_rw': [0.5, 0.001], 'imp_W_rls_cw': [0.995, 1.0, 0.1], 'dis_S_ctx_rw': [0.5, 0.0001], 'dis_S_rls_cw': [0.999, 1.0, 0.1], 'dis_W_ctx_rw': [0.5, 0.0001], 'dis_W_rls_cw': [0.999, 1.0, 0.1]}
+tasks 640
+done 50
+done 100
+done 150
+done 200
+done 250
+done 300
+done 350
+done 400
+done 450
+done 500
+done 550
+done 600
+tasks 204
+done 50
+done 100
+done 150
+done 200
+S tuned {'ctx_rw': [10.0, 0.0001], 'rls_cw': [0.998, 0.999, 10.0]}
+tasks 72
+done 50
+all done
