@@ -10,7 +10,7 @@ for lab,k in rows:
     if k=="RO + ACI + contextual filter": L.append("\\midrule")
 T=r"""\begin{table}[!htbp]
 \centering
-\caption{Release of real deep-drawn and trimmed parts (RDDAC, 8982 parts, 18 production orders). Means over eight runs (two geometries, $n_0\in\{20,30,40,50\}$ first-article parts per order; 33\,368 online decisions in total). Reject: share of parts rejected by the gate; FA, FR: totals over all runs; HF calls: share of parts sent to the scan-informed channel; miscoverage: mean / maximum of the realised per-channel miscoverage (target 5\%); $J$: expected cost per part for concave and convex parts and overall (mean $\pm$ s.d.\ over runs).}\label{tab:exp9}
+\caption{Release of real deep-drawn and trimmed parts (RDDAC, 8972 parts with both heights recorded (of 8982 records), 18 production orders). Means over eight runs (two geometries, $n_0\in\{20,30,40,50\}$ first-article parts per order; 33\,368 online decisions in total). Reject: share of parts rejected by the gate; FA, FR: totals over all runs; HF calls: share of parts sent to the scan-informed channel; miscoverage: mean / maximum of the realised per-channel miscoverage (target 5\%); $J$: expected cost per part for concave and convex parts and overall (mean $\pm$ s.d.\ over runs).}\label{tab:exp9}
 \scriptsize
 \setlength{\tabcolsep}{2.5pt}
 \resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccccccccc@{}}

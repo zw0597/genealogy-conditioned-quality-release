@@ -22,7 +22,7 @@ Code, pre-specified study protocols and per-run outputs for the manuscript
 | Further figures of the manuscript (`python figures_more.py F10`…`F14`; testbed, escalation headroom, DDACS, TubeBEND, RDDAC; each checked against the original generator) | `code/figures_more.py` | `code/figs_main/` |
 | Summaries, Holm adjustment, tables and figures | `code/gq_supplement*_summary.py`, `code/tables*.py`, `code/figures.py` | |
 
-Every confirmatory study was fixed in a dated protocol file before its runs (`code/SUPPLEMENT_PROTOCOL_*.md`).
+Every confirmatory study was fixed in a dated protocol file before its runs (`code/SUPPLEMENT_PROTOCOL_*.md`). The protocol files are kept as they were written: their motivations refer to internal reviews during development, protocols 7, 9, 10 and 19–24 belong to a separate study, and some files use earlier names (released plant = reference plant; final framework = genealogy-conditioned filter with safeguarded refresh; residual filter = global KF).
 All results, including unfavourable ones, are reported. `REPRODUCTION.md` describes the event-based replays.
 
 ## Environment

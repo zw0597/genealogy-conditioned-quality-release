@@ -262,7 +262,7 @@ def F4():
     # static twin: grey; global offset KF: black dashed; contextual KF: accent; with unguarded RO refresh: vermillion
     sty = {"Static twin": dict(color=GREY, ls="-"), "Global KF": dict(color="k", ls=(0, (4, 1.6))),
            "Contextual KF": dict(color=ACC, ls="-"), "Full backfeeding (ours)": dict(color=VER, ls="-")}
-    lab = {"Static twin": "no correction", "Global KF": "global offset KF", "Contextual KF": "contextual KF",
+    lab = {"Static twin": "no correction", "Global KF": "global KF", "Contextual KF": "contextual KF",
            "Full backfeeding (ours)": "with unguarded RO refresh"}
     fig = plt.figure(figsize=(W2, 88 * MM))
     l0, cw, gap = 0.058, 0.255, 0.078
@@ -662,7 +662,7 @@ def pharma_grid_data():
 
 def F9():
     G = pharma_grid_data()
-    meths = [("none", "Calibration\nonly"), ("ewma", "Threaded\nEWMA"), ("rls_var", "RLS with\npred. var."), ("gbm_ent", "Gradient\nboosting")]
+    meths = [("none", "Calibration\nonly"), ("ewma", "Threaded\nEWMA"), ("rls_var", "RLS with\npred. var."), ("gbm_ent", "Gradient-\nboosted (GBM)")]
     cells = [(c, h, k, rho) for c in ("imp", "dis") for h in ("S", "W") for k in (3.0, 4.0) for rho in (0.2, 0.5)]
     fig = plt.figure(figsize=(W1, 76 * MM))
     l, r, gap = 0.215, 0.985, 0.022
