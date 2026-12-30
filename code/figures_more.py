@@ -410,7 +410,7 @@ def F12():
     axc.xaxis.set_major_formatter(ticker.FormatStrFormatter("%.2f"))
     axc.xaxis.set_minor_locator(ticker.MultipleLocator(0.025)); axc.tick_params(axis="x", which="minor", top=True, bottom=True)
     axc.yaxis.set_major_locator(ticker.MultipleLocator(5))
-    axc.set_xlabel(r"Friction coefficient $\mu$"); axc.set_ylabel("Max. thinning (%)")
+    axc.set_xlabel(r"Friction coefficient"); axc.set_ylabel("Max. thinning (%)")
     l1 = legend(axc, [Line2D([], [], lw=0.8, **gs[0]), Line2D([], [], lw=0.8, **gs[1]),
                       Line2D([], [], color="k", lw=0.5, ls=(0, (4, 2))), Patch(color="#e6e6e6", lw=0)],
                 ["concave", "convex", "USL", "lot-to-lot range"], loc="upper left", handlelength=1.8)

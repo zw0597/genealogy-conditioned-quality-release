@@ -349,7 +349,7 @@ def F5():
             ("rls", "Same-design RLS"), ("rls_var", "   with pred. variance"), ("contextual_kf", "Contextual KF")]
     # plant encoded by the marker only: filled circle released plant, open square interaction/drift, open triangle non-additive
     plants = [("M0", "reference plant", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.25),
-              ("Mall", "interaction, drift", dict(marker="s", ms=3.0, mfc="w", mec="k"), 0.0),
+              ("Mall", "interaction, drift, wear", dict(marker="s", ms=3.0, mfc="w", mec="k"), 0.0),
               ("M4", "non-additive", dict(marker="^", ms=3.5, mfc="w", mec="k"), 0.25)]
     fig = plt.figure(figsize=(W1, 60 * MM))
     ax = fig.add_axes([0.305, 0.135, 0.665, 0.835])
@@ -618,8 +618,8 @@ def F8():
                  Line2D([], [], color=GREY, lw=0.9, ls=(0, (4, 1.6)), marker="s", ms=3.2, mfc="w", mec=GREY, mew=0.6)],
            ["filter", "RLS with pred. variance"], loc="upper center", ncol=2, borderaxespad=0.4)
     # (b) tablets, primary cells: horizontal dot plot, filled = dissolution, open = impurities
-    rows = [("filter_api", "API lots only\n" + r"($\rho_m(n_e-D)=0$)"),
-            ("filter_exc", "excipient lots only\n" + r"($\rho_m(n_e-D)=14.8$" + "–" + r"$27.5$)"),
+    rows = [("filter_api", "API-lot blocks only\n" + r"($\rho_m(n_e-D)=0$)"),
+            ("filter_exc", "excipient-lot blocks only\n" + r"($\rho_m(n_e-D)=14.8$" + "–" + r"$27.5$)"),
             ("filter", "all lots")]
     chars = [("dis", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.14), ("imp", dict(marker="o", ms=3.3, mfc="w", mec="k"), 0.14)]
     for r_, (m_, lab) in enumerate(rows):
@@ -628,7 +628,7 @@ def F8():
             ax2.errorbar(q["pct"], yy, xerr=[[q["pct"] - q["lo"]], [q["hi"] - q["pct"]]], ecolor="k", **EB, zorder=2)
             ax2.plot(q["pct"], yy, ls="", mew=0.6, zorder=3, **mk)
     ax2.axvline(0, color="k", lw=0.5)
-    ax2.set_yticks(range(3)); ax2.set_yticklabels([lab for _, lab in rows], linespacing=1.05)
+    ax2.set_yticks(range(3)); ax2.set_yticklabels([lab for _, lab in rows], linespacing=1.35)
     ax2.set_ylim(2.5, -0.5); ax2.tick_params(axis="y", which="both", left=False, right=False)
     ax2.set_xlabel("Cost difference (%)")
     ax2.set_xlim(-50, 115)
