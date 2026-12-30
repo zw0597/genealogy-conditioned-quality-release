@@ -1,4 +1,4 @@
-"""Data figures of paper A in the Journal of Process Control style (F3, F4, F5, F6, F7, F8, F9).
+"""Data figures of the manuscript (F3, F4, F5, F6, F7, F8, F9).
 
 usage (from this folder):  OMP_NUM_THREADS=1 python figures_main.py F3 F4 F5 F6 F7 F8 F9
 PDFs go to $FIG_OUT (default code/figs_main/), 200-dpi PNG previews to $FIG_PREVIEW.
@@ -108,7 +108,7 @@ def _cached(key, fn):
 
 # ============================================================================ F3: tracking on the spinning testbed
 def _F3_data():
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     import twin_ops as twin
     from fig_logging import logging_filter
     seed = 101
@@ -262,7 +262,7 @@ def F4():
     # static twin: grey; global offset KF: black dashed; contextual KF: accent; with unguarded RO refresh: vermillion
     sty = {"Static twin": dict(color=GREY, ls="-"), "Global KF": dict(color="k", ls=(0, (4, 1.6))),
            "Contextual KF": dict(color=ACC, ls="-"), "Full backfeeding (ours)": dict(color=VER, ls="-")}
-    lab = {"Static twin": "static twin", "Global KF": "global offset KF", "Contextual KF": "contextual KF",
+    lab = {"Static twin": "no correction", "Global KF": "global offset KF", "Contextual KF": "contextual KF",
            "Full backfeeding (ours)": "with unguarded RO refresh"}
     fig = plt.figure(figsize=(W2, 88 * MM))
     l0, cw, gap = 0.058, 0.255, 0.078
@@ -300,7 +300,7 @@ def F4():
                bbox_to_anchor=(0.5, rows[0] + hgt + 0.012)).get_frame().set_linewidth(0.4)
     h2 = [Line2D([], [], color="k", lw=0.9), Line2D([], [], color=ACC, lw=0.9), Line2D([], [], color=VER, lw=0.9, ls=(0, (4, 1.6)))]
     xc = (axs[4].get_position().x0 + axs[5].get_position().x1) / 2
-    fig.legend(h2, [r"true $f_H-f_R$", r"$\hat{\bar\epsilon}$, decomposed KF", r"unguarded refresh $\Delta\hat f+\hat{\bar\epsilon}$"],
+    fig.legend(h2, [r"true $f_H-f_R$", r"$\hat{\bar\epsilon}$, genealogy-conditioned filter", r"unguarded refresh $\Delta\hat f+\hat{\bar\epsilon}$"],
                loc="lower center", ncol=3, handlelength=2.2, columnspacing=1.6,
                bbox_to_anchor=(xc, rows[1] + hgt + 0.012)).get_frame().set_linewidth(0.4)
     for ax, s in zip(axs, "abcdef"):
@@ -348,7 +348,7 @@ def F5():
             ("ridge", "Ridge effects model"), ("ridge_slope", "Same-design ridge"), ("ridge_slope_var", "   with pred. variance"),
             ("rls", "Same-design RLS"), ("rls_var", "   with pred. variance"), ("contextual_kf", "Contextual KF")]
     # plant encoded by the marker only: filled circle released plant, open square interaction/drift, open triangle non-additive
-    plants = [("M0", "released plant", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.25),
+    plants = [("M0", "reference plant", dict(marker="o", ms=3.3, mfc="k", mec="k"), -0.25),
               ("Mall", "interaction, drift", dict(marker="s", ms=3.0, mfc="w", mec="k"), 0.0),
               ("M4", "non-additive", dict(marker="^", ms=3.5, mfc="w", mec="k"), 0.25)]
     fig = plt.figure(figsize=(W1, 60 * MM))

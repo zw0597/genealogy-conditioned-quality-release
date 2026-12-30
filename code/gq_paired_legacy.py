@@ -44,7 +44,7 @@ def run_seed(seed):
                    cold_ro=run(40, policy="ro_only"),
                    mature_voi=run(200, refresh=False),
                    mature_ro=run(200, policy="ro_only", refresh=False))
-    Path("results/legacy_reference_simulator/cie_seed_%02d.json" % seed).write_text(json.dumps(results, indent=2, allow_nan=False))
+    Path("results/legacy_reference_simulator/gq_seed_%02d.json" % seed).write_text(json.dumps(results, indent=2, allow_nan=False))
     print("Completed seed", seed, flush=True)
     return results
 
@@ -53,4 +53,4 @@ if __name__ == "__main__":
     seeds = tuple(map(int, sys.argv[1:])) or SEEDS
     with ProcessPoolExecutor(max_workers=4) as pool:
         rows = list(pool.map(run_seed, seeds))
-    Path("results/legacy_reference_simulator/cie_paired.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
+    Path("results/legacy_reference_simulator/gq_paired.json").write_text(json.dumps(rows, indent=2, allow_nan=False))

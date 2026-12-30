@@ -203,5 +203,5 @@ if J and G:
         outJ[str(q)] = res
     out["J"] = outJ
 
-Path("results/cie_supplement2_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True) + "\n")
+Path("results/gq_supplement2_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True) + "\n")
 print({k: (len(v) if hasattr(v, "__len__") else v) for k, v in out.items()})

@@ -97,5 +97,5 @@ for v, d in byv.items():
     outD[v] = row
 out["D"] = outD
 
-Path("results/cie_supplement_summary.json").write_text(json.dumps(out, indent=1, allow_nan=False) + "\n")
+Path("results/gq_supplement_summary.json").write_text(json.dumps(out, indent=1, allow_nan=False) + "\n")
 print(json.dumps({k: (len(v) if isinstance(v, (list, dict)) else v) for k, v in out.items()}))

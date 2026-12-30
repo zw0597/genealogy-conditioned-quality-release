@@ -1,5 +1,5 @@
 """Fifth pre-specified protocol (SUPPLEMENT_PROTOCOL_5.md). Run from code/:
-python cie_supplement5.py [Q|Q2|Q3|Rt|Re|S ...] [--workers N]   (resumable; Re needs Rt)"""
+python gq_supplement5.py [Q|Q2|Q3|Rt|Re|S ...] [--workers N]   (resumable; Re needs Rt)"""
 import json
 import pickle
 import sys
@@ -27,7 +27,7 @@ def costs():
 
 
 def stats(O, L, n0, seg_start=None):
-    import cie_supplement4 as S4
+    import gq_supplement4 as S4
     m = S4.summarise(O, L, n0, seg_start)
     Y = L["Yplant"]; sel = O["meas"].copy(); sel[:n0] = False; sel &= O["chan"] == 0
     z = (Y[sel] - O["mu_ro"][sel]) / O["sd_ro"][sel]
@@ -63,7 +63,7 @@ def task_Q(seed):
 
 
 def task_Q2(seed):
-    import cie_supplement4 as S4
+    import gq_supplement4 as S4
     costs(); line = S4.variant_line(seed); res = dict(part="Q2", seed=seed)
     for nt in (40, 200):
         mdl, _ = model(nt); mdl.m.rng = np.random.default_rng(1729); pred = mdl.predict(line["Xrec"])
@@ -78,7 +78,7 @@ _KERN = None
 
 
 def task_Q3(regime, seed):
-    import cie_transfer as CT
+    import gq_transfer as CT
     global _KERN
     costs()
     if _KERN is None:
@@ -146,7 +146,7 @@ def tasks(parts):
     if "Re" in parts:
         T += [("Re_%s_s%02d" % (v, s), task_Re, (s, v)) for v in ("static_aci",) + tuple(FILTERS) for s in range(91, 99)]
     if "Q3" in parts:
-        import cie_transfer as CT
+        import gq_transfer as CT
         T += [("Q3_%s_%d" % (r, s), task_Q3, (r, s)) for r, ss in CT.LINE_SEEDS.items() for s in ss]
     if "Q2" in parts:
         T += [("Q2_s%d" % s, task_Q2, (s,)) for s in range(211, 219)]

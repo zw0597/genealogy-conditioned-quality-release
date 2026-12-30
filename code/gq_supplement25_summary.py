@@ -1,4 +1,4 @@
-"""Summary of protocol 25 (results/supp25 -> results/cie_supplement25_summary.json). Run from code/."""
+"""Summary of protocol 25 (results/supp25 -> results/gq_supplement25_summary.json). Run from code/."""
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -70,7 +70,7 @@ for kind in ("heavy", "steps"):
         row["rel_vs_" + arm] = float(100 * np.mean(d) / np.mean([X[k]["m"]["cost"] for k in s]))
     out["H"].append(row)
 
-Path("results/cie_supplement25_summary.json").write_text(json.dumps(out, indent=1))
+Path("results/gq_supplement25_summary.json").write_text(json.dumps(out, indent=1))
 for r in out["D"]:
     c = r["lag_minus_approx"]; v = r["vs_D10"]
     print("%-11s D=%3d  J approx %.4f lag %.4f  diff %+.4f [%+.4f,%+.4f] wins %d  FA %d/%d  miscov %.2f/%.2f  vsD10 %+.4f [%+.4f,%+.4f] fb %d"

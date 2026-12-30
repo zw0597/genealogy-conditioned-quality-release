@@ -1,4 +1,4 @@
-"""LaTeX tables from results/cie_supplement_summary.json and results/exp6.json. Run from code/.
+"""LaTeX tables from results/gq_supplement_summary.json and results/exp6.json. Run from code/.
 
 Writes tab_paired.tex, tab_exp3.tex, tab_exp6.tex and (once Parts B and C exist) tab_sens.tex
 to $TAB_OUT (default ../../../latex if present, else ./tables)."""
@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 _LATEX = HERE.parents[2] / "latex"
 OUT = Path(os.environ.get("TAB_OUT", _LATEX if _LATEX.is_dir() else HERE / "tables"))
 OUT.mkdir(parents=True, exist_ok=True)
-S = json.loads((HERE / "results/cie_supplement_summary.json").read_text())
+S = json.loads((HERE / "results/gq_supplement_summary.json").read_text())
 
 
 def ci(p, nd=3):

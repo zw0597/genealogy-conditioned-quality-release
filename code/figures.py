@@ -209,7 +209,7 @@ def roll(x, w):
 
 
 def fig6():
-    # event-based simulator, seed 11 (cie_supplement.py, Part D); results/exp3_keep.pkl holds the reference-simulator run
+    # event-based simulator, seed 11 (gq_supplement.py, Part D); results/exp3_keep.pkl holds the reference-simulator run
     import glob
     K = {}
     for f in glob.glob("results/supp/D_keep_*.pkl"):
@@ -301,7 +301,7 @@ def fig8():
 
 def fig12():
     """Hindsight bound on the value of escalation (SUPPLEMENT_PROTOCOL_3, Part K) and realised VoI-R+."""
-    Sm = json.load(open("results/cie_supplement2_summary.json"))
+    Sm = json.load(open("results/gq_supplement2_summary.json"))
     K = Sm["K"]; I = Sm["I"]; F = Sm["F"]
     fa, hf = [15, 50, 150], [0.1, 0.3, 0.9]
     fig, ax = plt.subplots(1, 3, figsize=(7.4, 2.35), gridspec_kw=dict(wspace=0.45, width_ratios=[0.95, 0.95, 1.5]))

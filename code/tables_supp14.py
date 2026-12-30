@@ -62,7 +62,7 @@ Correction & $J$ & Hold & FA & Miscov. & Filter $-$ method (wins) & $J$ & Filter
 \end{tabular}}
 \end{table}
 """ % (R[("filter", 3.0, 1.0, 0)]["n"], "\n".join(rows[:-1])))
-(HERE / "results/cie_supplement14_summary.json").write_text(json.dumps(summ, indent=1))
+(HERE / "results/gq_supplement14_summary.json").write_text(json.dumps(summ, indent=1))
 for k in ("3.0", "4.0"):
     print("k", k)
     for m, _ in M:

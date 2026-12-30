@@ -24,4 +24,4 @@ Comparisons (filter minus method, paired over the 20 sampling seeds):
 Reported per comparison: over the 27 combinations, the range of the relative difference (in % of the
 method's mean cost), the number of combinations with the filter cheaper on average, and the number in
 which the 95% paired t-interval excludes zero in either direction. Status: post hoc sensitivity analysis.
-All results are reported. Driver: `cie_supplement26.py`; output `results/supp26_summary.json`.
+All results are reported. Driver: `gq_supplement26.py`; output `results/supp26_summary.json`.

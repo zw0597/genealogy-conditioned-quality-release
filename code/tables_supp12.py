@@ -32,5 +32,5 @@ Variant & $J$ & Hold (\%%) & FA & $-$ default filter & $-$ RLS+var & Wins \\
 \end{tabular}}
 \end{table}
 """ % "\n".join(rows))
-(HERE / "results/cie_supplement12_summary.json").write_text(json.dumps(summ, indent=1))
+(HERE / "results/gq_supplement12_summary.json").write_text(json.dumps(summ, indent=1))
 print("ok")

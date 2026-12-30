@@ -168,5 +168,5 @@ Policy & $J$ & Hold & Calls & Wins & Difference \\
 \end{tabular}}
 \end{table}
 """ % "\n".join(rows[:-1]))
-(HERE / "results/cie_supplement6_summary.json").write_text(json.dumps(summary, indent=1))
+(HERE / "results/gq_supplement6_summary.json").write_text(json.dumps(summary, indent=1))
 print("written to", OUT)

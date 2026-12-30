@@ -5,8 +5,8 @@ before any run below. The two method changes (F1, F2) were motivated by those
 results; they are therefore evaluated only on data not used so far (new seeds
 31-50 of the development line and the 12 transport lines, which were not used
 for any design decision), and every comparison below is reported whatever its
-outcome. Driver: `cie_supplement2.py`; outputs `results/supp2/`; summary
-`cie_supplement2_summary.py` -> `results/cie_supplement2_summary.json`.
+outcome. Driver: `gq_supplement2.py`; outputs `results/supp2/`; summary
+`gq_supplement2_summary.py` -> `results/gq_supplement2_summary.json`.
 
 ## E. Hindsight oracle bound (no method change)
 RO-only replays (event-based, as in Part A) on seeds 11-30, cold start (40 runs, audit
@@ -36,7 +36,7 @@ RO-only without refresh; tight deadline (90 s, mature, no refresh): VoI-R and Vo
 Primary comparisons: VoI-R+ vs VoI-R and vs RO-only in each block (paired t, seeds).
 
 ## G. Transport lines with VoI-R+
-The 12 lines of `cie_transfer.py` (locked kernels) at caps 0.5% and 1.5%, all arms
+The 12 lines of `gq_transfer.py` (locked kernels) at caps 0.5% and 1.5%, all arms
 (RO-only, random, learned, VoI-R) re-run on this platform plus VoI-R+ under the same
 fixed cap. Line = unit of replication.
 

@@ -30,4 +30,4 @@ def run_seed(seed):
 if __name__ == "__main__":
     with ProcessPoolExecutor(max_workers=2) as pool:
         rows = [row for group in pool.map(run_seed, range(11, 19)) for row in group]
-    Path("results/cie_event_stress.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
+    Path("results/gq_event_stress.json").write_text(json.dumps(rows, indent=2, allow_nan=False))

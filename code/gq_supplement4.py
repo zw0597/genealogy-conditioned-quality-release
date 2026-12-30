@@ -1,5 +1,5 @@
 """Fourth pre-specified protocol (SUPPLEMENT_PROTOCOL_4.md), Parts M, N (incl. tracing) and P.
-Run from code/:  python cie_supplement4.py [M|N|T ...] [--workers N]   (resumable)
+Run from code/:  python gq_supplement4.py [M|N|T ...] [--workers N]   (resumable)
 Part O (measured replays) is run by measured_v2.py from the archive root."""
 import json
 import pickle

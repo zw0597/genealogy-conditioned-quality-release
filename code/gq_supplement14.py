@@ -1,4 +1,4 @@
-"""Fourteenth protocol driver (SUPPLEMENT_PROTOCOL_14.md). Run from code/: python cie_supplement14.py"""
+"""Fourteenth protocol driver (SUPPLEMENT_PROTOCOL_14.md). Run from code/: python gq_supplement14.py"""
 import json, os, sys, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path

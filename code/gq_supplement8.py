@@ -1,5 +1,5 @@
 """Eighth pre-specified protocol (SUPPLEMENT_PROTOCOL_8.md). Run from code/:
-python cie_supplement8.py [T8|U8|X8 ...] [--workers N]   (resumable; U8 and X8 need T8)"""
+python gq_supplement8.py [T8|U8|X8 ...] [--workers N]   (resumable; U8 and X8 need T8)"""
 import json
 import sys
 import time
@@ -11,7 +11,7 @@ import numpy as np
 
 import twin_ops as twin
 import misspec
-import cie_supplement6 as S6
+import gq_supplement6 as S6
 
 OUT = Path("results/supp8")
 RIDGE_GRID = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0)
@@ -45,7 +45,7 @@ def task_U8(seed, plant, kind):
 
 
 def task_X8(regime, seed):
-    import cie_transfer as CT
+    import gq_transfer as CT
     S6.costs(); b = tuned()
     line = CT.make_line(regime, seed); mdl, _ = CT.base_model(); mdl.m.rng = np.random.default_rng(1729)
     pred = mdl.predict(line["Xrec"]); rows = []

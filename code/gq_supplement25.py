@@ -1,4 +1,4 @@
-"""Protocol 25 driver (SUPPLEMENT_PROTOCOL_25.md). Run from code/: python cie_supplement25.py
+"""Protocol 25 driver (SUPPLEMENT_PROTOCOL_25.md). Run from code/: python gq_supplement25.py
 Parts D (delay x drift, delayed-update approximation), A (audit frequency), H (heavy tails, abrupt shifts)."""
 import json, os, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
@@ -45,14 +45,14 @@ def _m(S6, O, L):
 
 
 def task_D(seed, drift, delay, arm):
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     S6.costs(); L = drift_line(S6.dev_line(), drift, seed)
     O = S6.run(L, 200, seed, context=True, decompose=True, delay=delay, lag_update=(arm == "lag"))
     return dict(part="D", seed=seed, drift=drift, delay=delay, arm=arm, m=_m(S6, O, L), fallback=O["kf_fallback"])
 
 
 def task_A(seed, audit):
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     S6.costs(); L = S6.dev_line()
     O = S6.run(L, 200, seed, context=True, decompose=True, audit=audit)
     n0 = 300; true = L["Yhf"] - O["ro_mu_final"]
@@ -63,7 +63,7 @@ def task_A(seed, audit):
 
 
 def task_H(seed, kind, arm):
-    import cie_supplement6 as S6, cie_supplement8 as S8
+    import gq_supplement6 as S6, gq_supplement8 as S8
     S6.costs(); L = robust_line(S6.dev_line(), kind, seed)
     if arm == "rls_var":
         O = S6.run(L, 200, seed, corr_var=True, **S8.opt_of("rls", S8.tuned()["rls"]))

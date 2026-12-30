@@ -1,11 +1,11 @@
 # Supplementary event-based experiments: pre-specified protocol
 
 Fixed on 2026-11-22 before any of the runs below were started. All cells are
-reported, whatever their outcome. Driver: `cie_supplement.py`; outputs in
-`results/supp/`; summary: `cie_supplement_summary.py` -> `results/cie_supplement_summary.json`.
+reported, whatever their outcome. Driver: `gq_supplement.py`; outputs in
+`results/supp/`; summary: `gq_supplement_summary.py` -> `results/gq_supplement_summary.json`.
 
 ## Platform note (reason for re-running the original seeds)
-Re-running `cie_paired.py` seed 11 on the current platform (macOS arm64, Python 3.12,
+Re-running `gq_paired.py` seed 11 on the current platform (macOS arm64, Python 3.12,
 NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.9.1) reproduces the mature (no refresh)
 arms exactly but not the cold-start arms: audit counts, nonconformance and
 miscoverage are identical, holds differ (cold RO-only 0.4866 vs archived 0.5403).
@@ -16,13 +16,13 @@ re-run entirely on one platform, including the original seeds 11-18. Archived
 outputs of the earlier platform are retained unchanged.
 
 ## Common settings
-Event-based simulator as in `cie_paired.py`: `observable_events=True, refresh_audit=True,
+Event-based simulator as in `gq_paired.py`: `observable_events=True, refresh_audit=True,
 shadow=True, risk_voi=True`, budget 0.05, all other settings at their defaults.
 Costs default c_FA=50, c_FR=5, c_H=1.5, c_HF=0.3. Paired 95% t intervals over seeds,
 the seed (gauge, audit and service draws) being the observation.
 
 ## Part A: replication with more seeds (cold start and mature)
-Seeds 11-30 (20 seeds). Arms and matching rule exactly as in `cie_paired.py`
+Seeds 11-30 (20 seeds). Arms and matching rule exactly as in `gq_paired.py`
 (VoI-R full refresh; random and learned matched to VoI-R's call count; VoI-R audit
 refresh; RO-only; mature VoI-R and RO-only with 200 training runs).
 Primary comparisons: cold VoI-R vs RO-only, vs matched random, vs matched learned.

@@ -16,7 +16,7 @@ Primary comparison: VoI-R+ vs gated RO-only and vs gated matched random (paired 
 
 ## J. Transport lines (12 lines, caps 0.5% and 1.5%, locked kernels)
 Arms with the refresh gate: RO-only, random (p = 0.10 under the cap), learned cascade, as in
-cie_transfer.py. Primary comparison: VoI-R+ vs each gated arm (line = unit).
+gq_transfer.py. Primary comparison: VoI-R+ vs each gated arm (line = unit).
 
 ## K. Oracle bound without refresh (added before any K run)
 The cold-start oracle logs of protocol 2 (Part E) were recorded on RO-only trajectories with

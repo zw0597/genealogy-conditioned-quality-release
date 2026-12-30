@@ -1,4 +1,4 @@
-"""Twelfth protocol driver (SUPPLEMENT_PROTOCOL_12.md). Run from code/: python cie_supplement12.py"""
+"""Twelfth protocol driver (SUPPLEMENT_PROTOCOL_12.md). Run from code/: python gq_supplement12.py"""
 import json, os, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
@@ -9,7 +9,7 @@ VAR = {"prior_x0.25": dict(prior_scale=0.5), "prior_x4": dict(prior_scale=2.0),
 
 
 def task(seed, v):
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     S6.costs(); L = S6.dev_line()
     return dict(part="P12", seed=seed, variant=v, m=S6.stats(S6.run(L, 200, seed, context=True, decompose=True, **VAR[v]), L))
 

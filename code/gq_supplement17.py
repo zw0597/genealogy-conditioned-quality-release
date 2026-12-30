@@ -1,25 +1,24 @@
-"""Sixteenth protocol driver (SUPPLEMENT_PROTOCOL_16.md). Run from code/: python cie_supplement16.py"""
-import json, os, sys, time
+"""Seventeenth protocol driver (SUPPLEMENT_PROTOCOL_17.md). Run from code/: python gq_supplement17.py"""
+import json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "cmp"))
-OUT = Path("results/supp16"); CMP_GRID = ((0.5, 1.0, 2.0), (1.0, 0.99, 0.95))
+OUT = Path("results/supp17")
 
 
 def spin(a):
     seed, plant = a
-    import cie_supplement6 as S6, misspec
+    import gq_supplement6 as S6, misspec
     S6.costs(); L = S6.dev_line() if plant == "M0" else misspec.misspecified_line(S6.dev_line(), plant, seed)
-    m = S6.stats(S6.run(L, 200, seed, context=True, decompose=True, kf_bank=True), L)
-    return dict(seed=seed, plant=plant, m=m)
+    return dict(seed=seed, plant=plant, m=S6.stats(S6.run(L, 200, seed, corr="gbm_ent", corr_var=True), L))
 
 
 def cmp(a):
     vm, k, rho, seed = a
     import cmp_release as C, cmp_followup as F
     D = C.load(); mu0, sd0 = C.ro_channel(D) if vm == "process" else F.ro_usage(D)
-    R = C.replay(D, mu0, sd0, "adgf", CMP_GRID, k=k, rho=rho, seed=seed)
-    return dict(vm=vm, k=k, rho=rho, seed=seed, m={x: v for x, v in C.metrics(R, C.TUNE_END, D["N"]).items()})
+    R = C.replay(D, mu0, sd0, "gbm_ent", None, k=k, rho=rho, seed=seed)
+    return dict(vm=vm, k=k, rho=rho, seed=seed, m=C.metrics(R, C.TUNE_END, D["N"]))
 
 
 if __name__ == "__main__":

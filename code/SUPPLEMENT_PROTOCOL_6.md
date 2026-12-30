@@ -6,7 +6,7 @@ only. Motivation (third independent review): the filter gain was measured agains
 baseline without bias correction and on a plant with the filter's additive entity structure;
 industrial run-to-run and mixed-effects baselines were missing; the gate ignores the costs;
 holds have no capacity limit; headline numbers should be confirmed on fresh seeds and lines.
-All results are reported. Driver `cie_supplement6.py`, outputs `results/supp6/`.
+All results are reported. Driver `gq_supplement6.py`, outputs `results/supp6/`.
 
 Common: event-based simulator, budget 5%, default costs (c_FA 50, c_FR 5, c_H 1.5, c_HF 0.3)
 unless varied, no surrogate refresh (the refresh is treated as a negative result).
@@ -40,6 +40,6 @@ h in {unlimited, 0.20, 0.10}; immature and mature surrogate; arms RO-only and Vo
 the RO-only runs with unlimited capacity also log the hindsight oracle.
 Primary: VoI-R+ minus RO-only for each h and surrogate state.
 
-## X. Confirmatory transport (new lines 301-312, four per regime of cie_transfer.py)
+## X. Confirmatory transport (new lines 301-312, four per regime of gq_transfer.py)
 Caps 0.5% and 1.5%; arms: adaptive calibration only (RO-only); final RO-only; final VoI-R+.
 Primary: final RO-only vs adaptive calibration only (filter gain), VoI-R+ vs final RO-only.

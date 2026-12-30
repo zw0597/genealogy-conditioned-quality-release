@@ -1,4 +1,4 @@
-"""Eleventh protocol driver (SUPPLEMENT_PROTOCOL_11.md). Run from code/: python cie_supplement11.py"""
+"""Eleventh protocol driver (SUPPLEMENT_PROTOCOL_11.md). Run from code/: python gq_supplement11.py"""
 import json, os, sys, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
@@ -8,12 +8,12 @@ OUT = Path("results/supp11")
 
 
 def par():
-    import cie_supplement8 as S8
+    import gq_supplement8 as S8
     return S8.tuned()
 
 
 def task_U(seed, plant, kind):
-    import cie_supplement6 as S6, cie_supplement8 as S8, misspec
+    import gq_supplement6 as S6, gq_supplement8 as S8, misspec
     S6.costs(); L = S6.dev_line() if plant == "M0" else misspec.misspecified_line(S6.dev_line(), plant, seed)
     p = par()[kind]
     O = S6.run(L, 200, seed, corr_var=True, **S8.opt_of(kind, p))
@@ -21,7 +21,7 @@ def task_U(seed, plant, kind):
 
 
 def task_X(regime, seed):
-    import cie_transfer as CT, cie_supplement6 as S6, cie_supplement8 as S8, twin_ops as twin
+    import gq_transfer as CT, gq_supplement6 as S6, gq_supplement8 as S8, twin_ops as twin
     S6.costs(); b = par()
     line = CT.make_line(regime, seed); mdl, _ = CT.base_model(); mdl.m.rng = np.random.default_rng(1729)
     pred = mdl.predict(line["Xrec"]); rows = []
@@ -35,7 +35,7 @@ def task_X(regime, seed):
 
 
 def task_V(seed, nt, c_fa):
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     return dict(S6.task_V(seed, nt, c_fa, "bayes"), part="V11")
 
 

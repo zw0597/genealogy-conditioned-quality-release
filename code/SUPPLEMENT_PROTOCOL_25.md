@@ -5,9 +5,9 @@ Purpose: answer reviewer questions on (i) the delayed-measurement approximation 
 and (iii) robustness of the Gaussian filter to heavy-tailed residuals and abrupt shifts.
 
 All runs use the released spinning line (`data/line_base.pkl`), the mature surrogate (200 HF snapshots),
-the event-based simulator with the settings of protocol 6 (`cie_supplement6.BASE`), default costs
+the event-based simulator with the settings of protocol 6 (`gq_supplement6.BASE`), default costs
 (c_FA = 50, c_FR = 5, c_H = 1.5, c_HF = 0.3) and **fresh seeds 161–168** (never used before).
-Driver: `cie_supplement25.py`; summary: `cie_supplement25_summary.py`; outputs `results/supp25/`.
+Driver: `gq_supplement25.py`; summary: `gq_supplement25_summary.py`; outputs `results/supp25/`.
 
 ## Part D — measurement delay × common drift (delayed-update approximation)
 

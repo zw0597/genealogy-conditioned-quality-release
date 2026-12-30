@@ -1,10 +1,10 @@
-"""Fifteenth protocol driver (SUPPLEMENT_PROTOCOL_15.md). Run from code/: python cie_supplement15.py"""
+"""Fifteenth protocol driver (SUPPLEMENT_PROTOCOL_15.md). Run from code/: python gq_supplement15.py"""
 import json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "cmp"))
 import cmp_followup as F
-import cie_supplement14 as S14
+import gq_supplement14 as S14
 
 OUT = Path("results/supp15")
 if __name__ == "__main__":

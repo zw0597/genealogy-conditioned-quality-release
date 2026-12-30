@@ -82,5 +82,5 @@ O = S4 / "O_measured.json"
 if O.is_file():
     out["O"] = json.loads(O.read_text())
 
-Path("results/cie_supplement4_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True) + "\n")
+Path("results/gq_supplement4_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True) + "\n")
 print({k: (len(v) if hasattr(v, "__len__") else v) for k, v in out.items()})

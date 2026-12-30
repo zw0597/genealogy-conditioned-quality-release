@@ -32,5 +32,5 @@ Plant & Selected $s$ (streams) & $J$ selected & $J$ default & $J$ RLS+var & Sele
 \end{tabular}}
 \end{table}
 """ % "\n".join(rows))
-(HERE / "results/cie_supplement13_summary.json").write_text(json.dumps(summ, indent=1, default=float))
+(HERE / "results/gq_supplement13_summary.json").write_text(json.dumps(summ, indent=1, default=float))
 print("ok")

@@ -1,6 +1,6 @@
 """Diagnostic: why does the RO refresh raise holds? Seed 51, cold start, RO-only gate."""
 import sys, numpy as np
-import cie_supplement as S, twin_ops as T
+import gq_supplement as S, twin_ops as T
 arm = sys.argv[1]
 opts = dict(policy="ro_only") if arm == "refresh" else dict(policy="ro_only", refresh=False)
 mdl, pred = S.model(40); cfg = dict(S.BASE, seed=51); cfg.update(opts)

@@ -72,10 +72,10 @@ if __name__=="__main__":
     with ProcessPoolExecutor(max_workers=3) as p:
         if sys.argv[1:] == ["nominal"]:
             jobs=[p.submit(press,g,"nominal") for g in ("concave","convex")]
-            target="cie_measured_nominal.json"
+            target="gq_measured_nominal.json"
         else:
             jobs=[p.submit(tube),p.submit(press,"concave"),p.submit(press,"convex")]
-            target="cie_measured_transfer.json"
+            target="gq_measured_transfer.json"
         rows=[]
         for job in jobs:
             group=job.result(); rows.extend(group); print(group[0]["dataset"],"complete",flush=True)

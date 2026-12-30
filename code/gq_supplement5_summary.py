@@ -64,7 +64,7 @@ if Q3:
                        for a in arms}
         res[str(q)]["n"] = len(seeds)
     out["Q3"] = res
-(HERE / "results/cie_supplement5_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True))
+(HERE / "results/gq_supplement5_summary.json").write_text(json.dumps(out, indent=1, allow_nan=True))
 
 
 def ci(p):

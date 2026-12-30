@@ -1,9 +1,9 @@
-"""Protocol 25 table (tab_delay.tex) from results/cie_supplement25_summary.json. TAB_OUT sets the output directory."""
+"""Protocol 25 table (tab_delay.tex) from results/gq_supplement25_summary.json. TAB_OUT sets the output directory."""
 import json, os
 from pathlib import Path
 import numpy as np
 
-S = json.loads(Path("results/cie_supplement25_summary.json").read_text())
+S = json.loads(Path("results/gq_supplement25_summary.json").read_text())
 OUT = Path(os.environ.get("TAB_OUT", "tables_tex"))
 NAME = {"none": "none", "slow": "slow (0.999, 0.5)", "fast": "fast (0.99, 0.5)", "fast_strong": "fast, strong (0.99, 1.0)"}
 

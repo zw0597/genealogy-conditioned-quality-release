@@ -67,4 +67,4 @@ $n_e$ & $\rho_m(n_e-D)$ & $J$ calibration only & $J$ RLS+var & $J$ filter & Filt
 \end{tabular}}
 \end{table}
 """ % "\n".join(rows))
-(HERE / "results/cie_supplement15_summary.json").write_text(json.dumps(summ, indent=1, default=float)); print("ok")
+(HERE / "results/gq_supplement15_summary.json").write_text(json.dumps(summ, indent=1, default=float)); print("ok")

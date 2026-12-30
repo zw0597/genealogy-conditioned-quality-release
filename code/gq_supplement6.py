@@ -1,5 +1,5 @@
 """Sixth pre-specified protocol (SUPPLEMENT_PROTOCOL_6.md). Run from code/:
-python cie_supplement6.py [T6|U|V|W|X ...] [--workers N]   (resumable; U needs T6)"""
+python gq_supplement6.py [T6|U|V|W|X ...] [--workers N]   (resumable; U needs T6)"""
 import json
 import pickle
 import sys
@@ -25,7 +25,7 @@ def costs(c_fa=50.0):
 
 
 def stats(O, L, n0=300):
-    import cie_supplement5 as S5
+    import gq_supplement5 as S5
     m = S5.stats(O, L, n0)
     m["forced"] = len(O.get("forced", []))
     return m
@@ -108,7 +108,7 @@ _KERN = None
 
 
 def task_X(regime, seed):
-    import cie_transfer as CT
+    import gq_transfer as CT
     costs()
     line = CT.make_line(regime, seed); mdl, _ = CT.base_model(); mdl.m.rng = np.random.default_rng(1729)
     pred = mdl.predict(line["Xrec"]); rows = []

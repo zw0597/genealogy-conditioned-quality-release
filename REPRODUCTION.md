@@ -1,11 +1,11 @@
-# CIE event-based spinning experiments
+# Event-based spinning experiments
 
 From the extracted supplementary archive, enter the code directory and run:
 
     python -m unittest -v test_observable_queue
-    python cie_paired.py
-    python cie_queue_stress.py
-    python cie_aggregate.py
+    python gq_paired.py
+    python gq_queue_stress.py
+    python gq_aggregate.py
 
 These scripts use the included spinning line and the 40-run and 200-run
 POD–GP checkpoints. They write per-seed outputs, paired replays, queue
@@ -42,7 +42,7 @@ policy.
 
 ## Independent-line and early-pilot validation
 
-From code/ run python cie_transfer.py and python cie_transfer_refit.py.
+From code/ run python gq_transfer.py and python gq_transfer_refit.py.
 The first uses 12 regenerated lines in three operating regimes, the original
 40-run RO checkpoint, and GP correction kernels fit on the first 300
 observations of the original development trajectory. It updates correction
@@ -53,27 +53,27 @@ discretionary release calls. No policy's cap depends on realised use by another
 policy. Actual audit and escalation calls and their costs are reported. Results
 include the full per-line table and comparisons using each line as one unit.
 
-From the supplementary archive root run python cie_measured_transfer.py.
+From the supplementary archive root run python gq_measured_transfer.py.
 It runs TubeBEND and the two RDDAC geometries under pilot-only limit construction.
 TubeBEND uses the first 80 tubes for commissioning and limits; RDDAC uses the
 first 80 parts of each geometry's first order for limits, and excludes that order
 from evaluation. Press feature scaling and model training use only available
 first-article records. The chronological validation uses a 10% hard cap. The
-generated cie_measured_transfer.json contains costs, hold and false-decision
+generated gq_measured_transfer.json contains costs, hold and false-decision
 metrics for all nine settings and all three policies. These replays use measured
 signals and constructed tolerances.
 
-Run python cie_measured_transfer.py nominal from the archive root to reproduce
+Run python gq_measured_transfer.py nominal from the archive root to reproduce
 the nominal-reference check. The first 80 parts of the 300-kN medium-lubrication
 order set its limits, and release evaluation uses only the later orders.
 
 ## Pre-specified supplementary experiments
 
-From code/ run `python cie_supplement.py` (Parts A-D of `SUPPLEMENT_PROTOCOL.md`,
-236 replays; resumable), then `python cie_supplement_summary.py` and
+From code/ run `python gq_supplement.py` (Parts A-D of `SUPPLEMENT_PROTOCOL.md`,
+236 replays; resumable), then `python gq_supplement_summary.py` and
 `python tables_supp.py`. Per-task outputs are in `results/supp/`, the summary in
-`results/cie_supplement_summary.json`. These replays supersede the archived
-8-seed event outputs (`results/cie_event_*.json`) for the paired, backfeeding and
+`results/gq_supplement_summary.json`. These replays supersede the archived
+8-seed event outputs (`results/gq_event_*.json`) for the paired, backfeeding and
 ablation tables; cold-start replays with GP refresh are deterministic on one
 platform but not bit-reproducible across platforms. Fig. 5 (`figures.py fig6`) reads
 the seed-11 traces in `results/supp/D_keep_*.pkl`. Outputs of the earlier reference
@@ -83,10 +83,10 @@ simulator, which can see HF results at submission, are kept separately in
 ## Second and third pre-specified protocols
 
 `code/SUPPLEMENT_PROTOCOL_2.md` and `code/SUPPLEMENT_PROTOCOL_3.md` were fixed before
-their runs. From code/ run `python cie_supplement2.py` (parts E-L; resumable), then
-`python cie_supplement2_summary.py`, `python tables_supp.py`, `python tables_supp2.py`
+their runs. From code/ run `python gq_supplement2.py` (parts E-L; resumable), then
+`python gq_supplement2_summary.py`, `python tables_supp.py`, `python tables_supp2.py`
 and `python figures.py fig6 fig12`. Outputs: `results/supp2/`, summary
-`results/cie_supplement2_summary.json`. New options in `twin_ops.run_gate`
+`results/gq_supplement2_summary.json`. New options in `twin_ops.run_gate`
 (defaults unchanged): `oracle_log`, `refresh_gate` (safeguarded refresh) and
 `adm="value"` (completion-probability-weighted admission). The tracing checks of
 Part H are in `tracing_bb.py`. The refresh diagnostics in `results/diag/`
@@ -94,15 +94,15 @@ Part H are in `tracing_bb.py`. The refresh diagnostics in `results/diag/`
 
 ## Fourth pre-specified protocol
 
-`code/SUPPLEMENT_PROTOCOL_4.md`: from code/ run `python cie_supplement4.py` (parts T, M, N),
+`code/SUPPLEMENT_PROTOCOL_4.md`: from code/ run `python gq_supplement4.py` (parts T, M, N),
 from the archive root `python measured_v2.py` (part O), then from code/
-`python cie_supplement4_summary.py` and `python tables_supp4.py`. Misspecified plants are
+`python gq_supplement4_summary.py` and `python tables_supp4.py`. Misspecified plants are
 defined in `misspec.py`; the variant recipe was screened with `explore_variant.py`.
 
 ## Fifth pre-specified protocol
 
-`code/SUPPLEMENT_PROTOCOL_5.md`: from code/ run `python cie_supplement5.py Rt S Q3 Q2 Q`, then
-`python cie_supplement5.py Re` (uses the tuning results), then `python cie_supplement5_summary.py`
+`code/SUPPLEMENT_PROTOCOL_5.md`: from code/ run `python gq_supplement5.py Rt S Q3 Q2 Q`, then
+`python gq_supplement5.py Re` (uses the tuning results), then `python gq_supplement5_summary.py`
 (writes `tab_refreshvar.tex`). New options in `twin_ops.run_gate` (defaults unchanged):
 `refresh_var` ("min", "post", "add"), `q_scale`, `strat_margin`.
 
@@ -111,23 +111,23 @@ The archive serves two manuscripts that share the simulation testbed. Release pa
 1-6, 8 and 11. Genealogy and tracing paper: protocols 2 (part H), 4 (part T), 7, 9 and 10.
 Each protocol file (code/SUPPLEMENT_PROTOCOL_n.md) names its driver and output folder:
 
-    python cie_supplement6.py ; python tables_supp6.py      # baselines, gates, hold capacity, new lines
-    python cie_supplement7.py ; python tables_supp7.py      # linkage stress, tracing stress (known onset)
-    python cie_supplement8.py ; python tables_supp8.py      # same-design ridge / RLS, cost-escape tables
+    python gq_supplement6.py ; python tables_supp6.py      # baselines, gates, hold capacity, new lines
+    python gq_supplement7.py ; python tables_supp7.py      # linkage stress, tracing stress (known onset)
+    python gq_supplement8.py ; python tables_supp8.py      # same-design ridge / RLS, cost-escape tables
     python gen_lines9.py                                    # three further base lines (about 12 min each;
                                                             # data/line_s71-73.pkl are not in the archive)
-    python cie_supplement9.py ; python linkage9.py ; python linkage9.py followup
+    python gq_supplement9.py ; python linkage9.py ; python linkage9.py followup
     (cd ddacs; python trace9.py <_E4_ddacs_extract.npz>)   # onset-free tracing, realistic goods issue
     python tables_supp9.py
-    python cie_supplement10.py ; python tables_supp10.py    # data-driven twin, end-to-end linkage + tracing
-    python cie_supplement11.py ; python tables_supp8.py     # baselines with predictive variance, frontier
+    python gq_supplement10.py ; python tables_supp10.py    # data-driven twin, end-to-end linkage + tracing
+    python gq_supplement11.py ; python tables_supp8.py     # baselines with predictive variance, frontier
 
 Use one BLAS/OpenMP thread per worker. Amendments made after a protocol was fixed are
 recorded at the end of its file.
-    python cie_supplement12.py ; python tables_supp12.py    # filter prior sensitivity, mechanism ablation
-    python cie_supplement13.py ; python tables_supp13.py    # prior scale selected from early data
+    python gq_supplement12.py ; python tables_supp12.py    # filter prior sensitivity, mechanism ablation
+    python gq_supplement13.py ; python tables_supp13.py    # prior scale selected from early data
     python cmp/build_table.py <PHM 2016 CMP data folder>    # per-wafer table (cmp/cmp_wafers.csv is included)
-    python cie_supplement14.py ; python tables_supp14.py    # measured CMP wafers with entity identifiers
+    python gq_supplement14.py ; python tables_supp14.py    # measured CMP wafers with entity identifiers
     python cmp/cmp_decomp.py                                # exploratory residual decomposition (CMP vs spinning)
-    python cie_supplement15.py ; python tables_supp15.py    # usage-aware VM, semi-synthetic persistence test
-    python cie_supplement16.py ; python tables_supp16.py    # self-tuning filter bank (twin_ops kf_bank; cmp method adgf)
+    python gq_supplement15.py ; python tables_supp15.py    # usage-aware VM, semi-synthetic persistence test
+    python gq_supplement16.py ; python tables_supp16.py    # self-tuning filter bank (twin_ops kf_bank; cmp method adgf)

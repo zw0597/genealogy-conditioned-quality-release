@@ -13,4 +13,4 @@ accepts and holds on parts 1001-12000 only, for the selected filter, the default
 information from its evaluation segment for selection. Seeds 101-120 (released plant) and 121-128
 (plants Mall and M4); mature surrogate; settings of protocols 6, 8 and 11.
 Primary: selected filter minus RLS with variance, 95% paired intervals; selected minus default.
-Driver `cie_supplement13.py`, outputs `results/supp13/`.
+Driver `gq_supplement13.py`, outputs `results/supp13/`.

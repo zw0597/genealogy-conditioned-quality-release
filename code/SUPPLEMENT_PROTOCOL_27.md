@@ -1,7 +1,7 @@
 # Supplementary protocol 27 (fixed 2026-12-30, before any run below)
 
-Purpose: compare the genealogy-conditioned filter with two context estimators that a reviewer is likely to
-name as the closest alternatives, on every process with entity identifiers:
+Purpose: compare the genealogy-conditioned filter with two context estimators that are the closest alternatives
+in the literature, on every process with entity identifiers:
 
 * `ctx_rw` - recursive Bayesian estimation of context states in the spirit of Tan et al. (2020, Asian J.
   Control 22, 1177-1187): a Kalman filter on the same regressors in which every state (global and entity)
@@ -38,5 +38,5 @@ Primary comparisons: filter minus ctx_rw and filter minus rls_cw in cost per uni
 t-interval, on the spinning line (M0), CMP process VM (k = 3), CMP usage-aware VM and the two tablet primary
 cells (10 comparisons: five settings x two estimators; Holm adjustment over these 10 reported alongside;
 the first version of this file said '8', a counting error corrected before any result was summarised). All results are reported,
-whichever direction they take. Driver `cie_supplement27.py`, module `ctx_baselines.py`, outputs
+whichever direction they take. Driver `gq_supplement27.py`, module `ctx_baselines.py`, outputs
 `results/supp27/`, summary `results/supp27_summary.json`.

@@ -4,7 +4,7 @@ Fixed on 2026-11-25 before any run below. Motivation (editor-style review of the
 paper A): show that the filter's prior variances do not confer an advantage over the tuned
 baselines, and locate the filter's gain over recursive least squares with predictive variance.
 Seeds 101-120 (released plant), mature surrogate, settings of protocols 6, 8 and 11, paired with
-the protocol-6 runs of the default filter. Driver `cie_supplement12.py`, outputs `results/supp12/`.
+the protocol-6 runs of the default filter. Driver `gq_supplement12.py`, outputs `results/supp12/`.
 
 (a) Prior sensitivity: all prior standard deviations of the filter multiplied by 0.5 or 2
 (variances x0.25 and x4); process noise unchanged.

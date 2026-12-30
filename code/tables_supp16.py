@@ -44,4 +44,4 @@ Setting & $J$ bank & FA & Bank $-$ hand-set filter & Bank $-$ RLS with variance 
 \end{tabular}}
 \end{table}
 """ % "\n".join(rows))
-(HERE / "results/cie_supplement16_summary.json").write_text(json.dumps(summ, indent=1, default=float)); print("ok")
+(HERE / "results/gq_supplement16_summary.json").write_text(json.dumps(summ, indent=1, default=float)); print("ok")

@@ -1,4 +1,4 @@
-"""LaTeX tables for SUPPLEMENT_PROTOCOL_4.md. Run from code/ after cie_supplement4_summary.py."""
+"""LaTeX tables for SUPPLEMENT_PROTOCOL_4.md. Run from code/ after gq_supplement4_summary.py."""
 import json
 import os
 from pathlib import Path
@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 _LATEX = HERE.parents[2] / "latex"
 OUT = Path(os.environ.get("TAB_OUT", _LATEX if _LATEX.is_dir() else HERE / "tables"))
-S = json.loads((HERE / "results/cie_supplement4_summary.json").read_text())
+S = json.loads((HERE / "results/gq_supplement4_summary.json").read_text())
 
 
 def ci(p, nd=3, pct=False):

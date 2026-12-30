@@ -7,8 +7,8 @@ not shown to accept a useful one; (ii) the simulation evidence may hold by const
 because the plant shares the filter's structure; (iii) the measured-data comparisons lacked
 hold/acceptance rates and uncertainty, and some pilot-limit settings are degenerate;
 (iv) the split-calibration bound is vacuous when the nonconforming share is below alpha.
-All results below are reported, whatever their outcome. Driver `cie_supplement4.py`,
-outputs `results/supp4/`, summary `cie_supplement4_summary.py`.
+All results below are reported, whatever their outcome. Driver `gq_supplement4.py`,
+outputs `results/supp4/`, summary `gq_supplement4_summary.py`.
 
 ## M. New product variant (refresh should help)
 Scenario design (done before this protocol, using only the HF model and the RO channels;
@@ -39,7 +39,7 @@ Tracing under Mall: the 100 Exp.-5 scenarios (same random streams) with the Mall
 black-box residual BF (GBM), isotropic twin-residual BF and the signature factor.
 
 ## O. Measured replays with uncertainty
-`cie_measured_transfer.py` settings (TubeBEND three limit pairs; RDDAC concave and convex)
+`gq_measured_transfer.py` settings (TubeBEND three limit pairs; RDDAC concave and convex)
 with press limits at 4, 6, 8, 12 and 16 scaled MADs (12 and 16 added to obtain realistic
 nonconforming shares). Arms adaptive RO, filtered RO, VoI-R, 10% cap. Reported for every
 setting: acceptance, hold, nonconforming share, cost, and the VoI-R minus filtered-RO cost

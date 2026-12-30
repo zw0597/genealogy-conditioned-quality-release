@@ -1,6 +1,6 @@
 """Supplementary event-based experiments (see SUPPLEMENT_PROTOCOL.md). Run from code/.
 
-usage: python cie_supplement.py [A|B|C|D ...] [--workers N]
+usage: python gq_supplement.py [A|B|C|D ...] [--workers N]
 Each task writes results/supp/<task>.json and is skipped if that file exists,
 so an interrupted run can be resumed.
 """
@@ -18,8 +18,8 @@ OUT = Path("results/supp")
 DEFAULT_COSTS = (twin.C_FA, twin.C_FR, twin.C_H, twin.C_HF)
 BASE = dict(budget=0.05, refresh=True, refresh_audit=True, shadow=True, risk_voi=True,
             policy="voi", observable_events=True)
-RANDOM_P = (0.025, 0.05, 0.10, 0.25, 1.00)          # as in cie_paired.py
-LEARNED_F = (0.10, 0.25, 0.50, 1.00)                 # as in cie_paired.py
+RANDOM_P = (0.025, 0.05, 0.10, 0.25, 1.00)          # as in gq_paired.py
+LEARNED_F = (0.10, 0.25, 0.50, 1.00)                 # as in gq_paired.py
 _LINE = None
 _MODELS = {}
 

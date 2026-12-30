@@ -18,4 +18,4 @@ protocols 6/8/11; paired with the protocol-6 default filter and the protocol-11 
 (b) CMP, evaluation segment, k = 3 and 4, 20% gauged (seeds 1-20) and all gauged, process-signal VM;
 k = 3, 20% gauged, usage-aware VM; paired with the protocol-14/15 filter, RLS with predictive variance and
 calibration only.
-Driver `cie_supplement16.py`, outputs `results/supp16/`.
+Driver `gq_supplement16.py`, outputs `results/supp16/`.

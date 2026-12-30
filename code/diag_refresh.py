@@ -1,7 +1,7 @@
 """Diagnostic (not part of the pre-specified protocols): is the RO refresh harmful because the
 filter's HF-RO bias state is not reset after a refresh (double correction)? Seeds 51-54."""
 import json, sys
-import cie_supplement as S
+import gq_supplement as S
 seed, ntrain, arm = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 opts = {"voi_refresh": {}, "voi_reset": dict(reset_eps=True), "voi_norefresh": dict(refresh=False),
         "ro_refresh": dict(policy="ro_only"), "ro_reset": dict(policy="ro_only", reset_eps=True),

@@ -226,7 +226,7 @@ def F10():
 
 # ============================================================================ F11: hindsight headroom (fig12)
 def _F11_data():
-    Sm = json.load(open("results/cie_supplement2_summary.json"))
+    Sm = json.load(open("results/gq_supplement2_summary.json"))
     K = Sm["K"]; I = Sm["I"]; F = Sm["F"]
     fa, hf = [15, 50, 150], [0.1, 0.3, 0.9]
     vmax = max(c["pct_cap"] for c in K)
@@ -268,7 +268,7 @@ def F11():
         ck.eq(E0[j][0][:, 1], [lo, hi], "(c) 95%% interval %s" % state)
     plt.close(f0)
     print("F11 identity: %d checks; heatmaps (pct_cap, 2 x 9 cells), colour limits, cell labels, frame, bar heights and "
-          "95%% paired intervals equal figures.fig12 (fig12_oracle.pdf); source results/cie_supplement2_summary.json" % ck.n)
+          "95%% paired intervals equal figures.fig12 (fig12_oracle.pdf); source results/gq_supplement2_summary.json" % ck.n)
 
     fig = plt.figure(figsize=(W2, 59 * MM))
     b0, hh = 0.175, 0.715
@@ -433,14 +433,14 @@ def F12():
     axd.set_xlim(-0.6, 10.6); axd.set_ylim(0, 2.0)
     axd.set_yticks(np.arange(0, 1.76, 0.25))
     axd.set_xticks(x)
-    axd.set_xticklabels(["Static RO", "RO + ACI", "+ residual\nfilter", "+ context\nfilter", "+ physics\nfilter", "Random",
+    axd.set_xticklabels(["Static RO", "RO + ACI", "+ global\nfilter", "+ lot\nindicators", "+ physics-\ninformed", "Random",
                          "VoI (hold)", "VoI-R", "VoI,\n$b$ = 0.5", "VoI-R,\n$b$ = 0.5", "All (no cap)"])
     axd.tick_params(axis="x", which="both", bottom=False, top=False)
     axd.tick_params(axis="y", right=False)
     axd.set_ylabel("Expected cost per part")
     # group names of the two blocks of variants as category labels on the top axis
     top = axd.secondary_xaxis("top")
-    top.set_xticks([2.0, 7.5]); top.set_xticklabels(["Calibration and backfeeding", "Arbitration (on physics-informed filter)"])
+    top.set_xticks([2.0, 7.5]); top.set_xticklabels(["Calibration and filter variants", "Escalation (physics-informed filter)"])
     top.tick_params(length=0, pad=2.5)
     a2 = axd.twinx()
     a2.plot(x, R["hold"], color="k", lw=0.8, marker="D", ms=3.0, mfc="k", mec="w", mew=0.5, zorder=5)
@@ -557,7 +557,7 @@ def F13():
         if e_ > 0:
             a.text(xi, 0.011, "%.0f%%" % e_, ha="center", va="bottom", fontsize=7, bbox=NUMBOX, zorder=4)
     a.set_xlim(-0.6, 6.6); a.set_ylim(0, 0.62); a.set_yticks(np.arange(0, 0.51, 0.1))
-    a.set_xticks(x); a.set_xticklabels(["Static\nRO", "RO +\nACI", "+ filter", "Random", "VoI\n(hold)", "All, no\ncap", "VoI-R\n(ours)"])
+    a.set_xticks(x); a.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nfilter", "Random", "VoI\n(hold)", "All, no\ncap", "VoI-R"])
     a.tick_params(axis="x", which="both", bottom=False, top=False); a.tick_params(axis="y", right=False)
     a.set_ylabel("Expected cost per tube")
     a2 = a.twinx()
@@ -686,7 +686,7 @@ def F14():
         Cc.annotate("FA %d" % f_, (xi, c_ + s_), xytext=(0, 2.5), textcoords="offset points", ha="center", va="bottom", fontsize=7)
     Cc.set_xlim(-0.6, 7.6); Cc.set_ylim(0, 1.3); Cc.set_yticks(np.arange(0, 1.01, 0.2))
     Cc.set_xticks(x)
-    Cc.set_xticklabels(["Static\nRO", "RO +\nACI", "+ residual\nfilter", "+ context\nfilter", "Random", "VoI\n(hold)", "VoI-R", "All\n(no cap)"])
+    Cc.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nfilter", "+ order\neffects", "Random", "VoI\n(hold)", "VoI-R", "All\n(no cap)"])
     Cc.tick_params(axis="x", which="both", bottom=False, top=False); Cc.tick_params(axis="y", right=False)
     Cc.set_ylabel("Expected cost per part")
     Ct = Cc.twinx()

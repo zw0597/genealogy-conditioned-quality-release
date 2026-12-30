@@ -7,7 +7,7 @@ quality results by lot type on the whole record (API lots: dissolution 0.46, tot
 against a permutation null of 0.23; excipient lots 0.08-0.19 against 0.02). This inspection motivated
 the choice of data set and is disclosed. Motivation: the CMP record had short-lived dominant entities;
 this record has long-lived excipient lots and short-lived API lots in one stream. Code `pharma/pharma_release.py`,
-driver `cie_supplement18.py`, outputs `results/supp18/`.
+driver `gq_supplement18.py`, outputs `results/supp18/`.
 
 ## Data
 Zagar & Mihelic (2022), Sci. Data 9:99, figshare collection 10.6084/m9.figshare.c.5645578 (CC BY 4.0):

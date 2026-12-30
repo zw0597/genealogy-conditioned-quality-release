@@ -1,4 +1,4 @@
-"""Thirteenth protocol driver (SUPPLEMENT_PROTOCOL_13.md). Run from code/: python cie_supplement13.py"""
+"""Thirteenth protocol driver (SUPPLEMENT_PROTOCOL_13.md). Run from code/: python gq_supplement13.py"""
 import json, os, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
@@ -16,13 +16,13 @@ def early_lpd(O, L, lo=300, hi=SEG):
 
 
 def task(seed, plant, arm):
-    import cie_supplement6 as S6, cie_supplement8 as S8, misspec
+    import gq_supplement6 as S6, gq_supplement8 as S8, misspec
     S6.costs(); L = S6.dev_line() if plant == "M0" else misspec.misspecified_line(S6.dev_line(), plant, seed)
     if arm == "rls_var":
         O = S6.run(L, 200, seed, corr_var=True, **S8.opt_of("rls", S8.tuned()["rls"]))
     else:
         O = S6.run(L, 200, seed, context=True, decompose=True, prior_scale=float(arm))
-    m = S6.stats(O, L); seg = __import__("cie_supplement4").summarise(O, L, 300, SEG)["seg"]
+    m = S6.stats(O, L); seg = __import__("gq_supplement4").summarise(O, L, 300, SEG)["seg"]
     return dict(part="P13", seed=seed, plant=plant, arm=arm, lpd_early=early_lpd(O, L), seg=seg, m=m)
 
 

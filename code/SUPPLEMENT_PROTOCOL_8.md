@@ -5,7 +5,7 @@ that the two estimators run). Motivation (fourth independent review of paper A):
 EWMA and ridge baselines of protocol 6 had a common wear slope and tool offsets, whereas the
 plant draws a wear gain per tool and the filter has one wear-slope state per tool, so the
 protocol-6 comparison partly measured model structure. All results are reported. Driver
-`cie_supplement8.py`, outputs `results/supp8/`. Settings as in protocol 6 (budget 5%,
+`gq_supplement8.py`, outputs `results/supp8/`. Settings as in protocol 6 (budget 5%,
 default costs, no refresh, VoI-R with value-weighted admission).
 
 ## Baselines (baselines_corr.py)

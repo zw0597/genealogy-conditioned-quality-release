@@ -1,6 +1,6 @@
 """Second set of pre-specified experiments (SUPPLEMENT_PROTOCOL_2.md). Run from code/.
 
-usage: python cie_supplement2.py [E|F|G|H ...] [--workers N]
+usage: python gq_supplement2.py [E|F|G|H ...] [--workers N]
 Each task writes results/supp2/<task>.json and is skipped if it exists (resumable).
 """
 import json
@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-import cie_supplement as S
+import gq_supplement as S
 import twin_ops as twin
 
 OUT = Path("results/supp2")
@@ -19,7 +19,7 @@ PLUS = dict(refresh_gate=True, adm="value")          # VoI-R+ (protocol 2, F1 + 
 
 
 def run_full(seed, ntrain, **options):
-    """Like cie_supplement.run but also returns the oracle log and refresh decisions."""
+    """Like gq_supplement.run but also returns the oracle log and refresh decisions."""
     mdl, pred = S.model(ntrain)
     cfg = dict(S.BASE, seed=seed); cfg.update(options)
     O = twin.run_gate(S.line(), mdl, (pred[0].copy(), pred[1].copy()), cfg)
@@ -86,7 +86,7 @@ _KERNELS = None
 
 
 def task_G(regime, seed, gated_only=False):
-    import cie_transfer as CT
+    import gq_transfer as CT
     global _KERNELS
     if _KERNELS is None:
         _KERNELS = CT.development_kernels()
@@ -126,7 +126,7 @@ def tasks(parts):
     if "H" in parts:
         T += [("H_%s" % t, task_H, (t,)) for t in ("lot", "tool", "lathe", "lub")]
     if "G" in parts:
-        import cie_transfer as CT
+        import gq_transfer as CT
         T += [("G_%s_%d" % (r, s), task_G, (r, s)) for r, seeds in CT.LINE_SEEDS.items() for s in seeds]
     if "L" in parts:
         T += [("L_v%02d_s%02d" % (k, s), task_L, (s, k)) for k in range(len(S.D_VARIANTS))
@@ -134,7 +134,7 @@ def tasks(parts):
     if "K" in parts:
         T += [("K_n%d_s%02d" % (n, s), task_K, (s, n)) for n in (40, 200) for s in range(31, 51)]
     if "J" in parts:
-        import cie_transfer as CT
+        import gq_transfer as CT
         T += [("J_%s_%d" % (r, s), task_G, (r, s, True)) for r, seeds in CT.LINE_SEEDS.items() for s in seeds]
     if "I" in parts:
         T += [("I_s%02d" % s, task_I, (s,)) for s in range(31, 51)]

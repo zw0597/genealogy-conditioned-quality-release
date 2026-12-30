@@ -120,5 +120,5 @@ if __name__ == "__main__":
     with ProcessPoolExecutor(max_workers=4) as pool:
         rows = [row for part in pool.map(one, [(k, s, kernels) for k, seeds in LINE_SEEDS.items()
                                                 for s in seeds]) for row in part]
-    Path("results/cie_transfer_rows.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
-    Path("results/cie_transfer_summary.json").write_text(json.dumps(summarize(rows), indent=2, allow_nan=False))
+    Path("results/gq_transfer_rows.json").write_text(json.dumps(rows, indent=2, allow_nan=False))
+    Path("results/gq_transfer_summary.json").write_text(json.dumps(summarize(rows), indent=2, allow_nan=False))

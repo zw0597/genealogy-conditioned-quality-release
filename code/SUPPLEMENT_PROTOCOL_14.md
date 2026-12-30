@@ -4,7 +4,7 @@
 Fixed on 2026-11-25 before any method was run on these data; only the data structure was
 inspected (entity counts, usage-counter resets, regime means). Motivation (editor-style
 reviews): the filter had not been tested on measured data with entity identifiers and wear
-counters. All results are reported. Code `cmp/cmp_release.py`, driver `cie_supplement14.py`,
+counters. All results are reported. Code `cmp/cmp_release.py`, driver `gq_supplement14.py`,
 outputs `results/supp14/`.
 
 ## Data

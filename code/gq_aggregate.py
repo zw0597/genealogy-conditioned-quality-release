@@ -7,7 +7,7 @@ from statistics import mean, stdev
 from scipy.stats import t
 
 RESULTS = Path("results")
-rows = json.loads((RESULTS / "cie_event_paired.json").read_text())
+rows = json.loads((RESULTS / "gq_event_paired.json").read_text())
 assert [r["seed"] for r in rows] == list(range(11, 19))
 for row in rows:
     assert row["cold_voi"]["calls"] == row["cold_random"]["calls"] == row["cold_learned"]["calls"]
@@ -36,7 +36,7 @@ for test, bases in (("cold_voi", cold[:-1]), ("mature_voi", mature[:-1])):
                                    lower=sum(x < 0 for x in d), n=len(d),
                                    percent=-100*center/out["arms"][base]["cost"])
 
-stress_path = RESULTS / "cie_event_stress.json"
+stress_path = RESULTS / "gq_event_stress.json"
 if stress_path.is_file():
     stress = json.loads(stress_path.read_text())
     out["queue_stress"] = {}
@@ -50,4 +50,4 @@ if stress_path.is_file():
         out["queue_stress"][s] = arms
 
 print(json.dumps(out, indent=2, allow_nan=False))
-(RESULTS / "cie_event_summary.json").write_text(json.dumps(out, indent=2, allow_nan=False)+"\n")
+(RESULTS / "gq_event_summary.json").write_text(json.dumps(out, indent=2, allow_nan=False)+"\n")

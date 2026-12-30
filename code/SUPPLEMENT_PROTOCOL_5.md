@@ -8,8 +8,8 @@ f_H = f_R + Delta and therefore over-confident by construction; the refresh resu
 reflect this defect rather than a general property; (ii) the global-KF comparator may be
 mistuned (it cost more than no filter); (iii) the theorem covers a stratified split
 calibrator, whereas the evaluated rolling calibrator is unstratified. All results are
-reported. Driver `cie_supplement5.py`, outputs `results/supp5/`, summary
-`cie_supplement5_summary.py`.
+reported. Driver `gq_supplement5.py`, outputs `results/supp5/`, summary
+`gq_supplement5_summary.py`.
 
 Common settings: event-based simulator, VoI-R with value-weighted admission (adm="value"),
 budget 5%, default costs, audit refresh as in Part A.
@@ -23,7 +23,7 @@ Primary: each refresh arm minus no refresh (paired over 20 seeds).
 ## Q2. New product variant (new lines 211-218)
 As Part M of protocol 4 (B2 from part 1600, 30 first-article HF runs), same six arms.
 Primary: variant-segment cost of each refresh arm minus no refresh.
-## Q3. Transport lines (the 12 lines of cie_transfer.py, locked kernels, caps 0.5%/1.5%)
+## Q3. Transport lines (the 12 lines of gq_transfer.py, locked kernels, caps 0.5%/1.5%)
 Arms: VoI-R with no refresh, unguarded post, unguarded add, safeguarded post, safeguarded add.
 Primary: refresh arms minus no refresh (line = unit).
 

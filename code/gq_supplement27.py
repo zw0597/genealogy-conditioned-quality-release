@@ -1,4 +1,4 @@
-"""Protocol 27 driver (SUPPLEMENT_PROTOCOL_27.md). Run from code/: python cie_supplement27.py [S C U T]"""
+"""Protocol 27 driver (SUPPLEMENT_PROTOCOL_27.md). Run from code/: python gq_supplement27.py [S C U T]"""
 import json, os, sys, time, itertools
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
@@ -22,7 +22,7 @@ def _kw(kind, par):
 # ----------------------------------------------------------------------------- spinning line
 def sp_tune(kind, par, seed):
     import ctx_baselines as X; X.install()
-    import cie_supplement6 as S6
+    import gq_supplement6 as S6
     S6.costs(); L = S6.dev_line()
     O = S6.run(L, 200, seed, corr_var=True, corr=kind, corr_kw=_kw(kind, par))
     return dict(part="ST", kind=kind, par=par, seed=seed, m=S6.stats(O, L))
@@ -30,7 +30,7 @@ def sp_tune(kind, par, seed):
 
 def sp_eval(kind, par, plant, seed):
     import ctx_baselines as X; X.install()
-    import cie_supplement6 as S6, misspec
+    import gq_supplement6 as S6, misspec
     S6.costs(); L = S6.dev_line() if plant == "M0" else misspec.misspecified_line(S6.dev_line(), plant, seed)
     O = S6.run(L, 200, seed, corr_var=True, corr=kind, corr_kw=_kw(kind, par))
     return dict(part="SU", kind=kind, par=par, plant=plant, seed=seed, m=S6.stats(O, L))

@@ -15,4 +15,4 @@ Evaluation: (a) spinning line, seeds 101-120 (released plant) and 121-128 (Mall,
 settings of protocols 6/8/11, paired with the default filter (protocol 6) and RLS with predictive variance
 (protocol 11); (b) CMP evaluation segment, process-signal VM: k = 3 and 4, 20% gauged (seeds 1-20) and all
 gauged; usage-aware VM: k = 3, 20% gauged; paired with protocols 14-15.
-Driver `cie_supplement17.py`, outputs `results/supp17/`.
+Driver `gq_supplement17.py`, outputs `results/supp17/`.

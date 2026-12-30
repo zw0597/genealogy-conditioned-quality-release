@@ -139,7 +139,7 @@ Design $c_{FA}$ & 15 & 50 & 150 & 15 & 50 & 150 & 15 & 50 & 150 \\
 \end{tabular}
 \end{table}
 """ % "\n".join(rows[:-1]))
-(HERE / "results/cie_supplement8_summary.json").write_text(json.dumps(summary, indent=1))
+(HERE / "results/gq_supplement8_summary.json").write_text(json.dumps(summary, indent=1))
 print(json.dumps({k: v for k, v in summary.items() if k != "costmis"}, indent=0)[:3000])
 
 
@@ -177,4 +177,4 @@ Policy & $J$ & FA & ppm & Hold (\%%) \\
 \end{tabular}
 \end{table}
 """ % "\n".join(rows[:-1]))
-(HERE / "results/cie_supplement8_summary.json").write_text(json.dumps(summary, indent=1))
+(HERE / "results/gq_supplement8_summary.json").write_text(json.dumps(summary, indent=1))

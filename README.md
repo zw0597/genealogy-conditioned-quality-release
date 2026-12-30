@@ -8,20 +8,22 @@ Code, pre-specified study protocols and per-run outputs for the manuscript
 | Part of the paper | Code | Outputs |
 |---|---|---|
 | Spinning-line testbed (HF model, line simulator, reduced-order POD–GP channel) | `code/hf_model.py`, `code/line_sim.py`, `code/rom.py`, `code/gen_hf_data.py` | `code/data/` |
-| Genealogy-conditioned mismatch filter, release gate with adaptive conformal calibration, value-of-information escalation | `code/twin_ops.py`, `code/observable_queue.py`, `code/cie_paired.py` | `code/results/` |
+| Genealogy-conditioned mismatch filter, release gate with adaptive conformal calibration, value-of-information escalation | `code/twin_ops.py`, `code/observable_queue.py`, `code/gq_paired.py` | `code/results/` |
 | Baselines (adaptive calibration, threaded EWMA, ridge random effects, RLS with forgetting, gradient boosting) | `code/baselines_corr.py` | `code/results/supp*` |
-| New lines, misspecified plants | `code/cie_transfer.py`, `code/cie_transfer_refit.py`, `code/misspec.py` | `code/results/cie_transfer_*` |
+| New lines, misspecified plants | `code/gq_transfer.py`, `code/gq_transfer_refit.py`, `code/misspec.py` | `code/results/gq_transfer_*` |
 | Third-party FE press line (DDACS) | `code/ddacs/` | `code/ddacs/exp8_summary.json` |
 | Measured CMP wafers (PHM 2016) | `code/cmp/` | `code/results/supp14`–`supp17` |
 | Measured pharmaceutical tablet batches | `code/pharma/` | `code/results/supp18` |
-| Delay × drift, audit frequency, heavy tails and abrupt shifts (protocol 25) | `code/cie_supplement25.py`, `code/cie_supplement25_summary.py`, `code/tables_supp25.py`; delay-aware update via `lag_update=True` in `twin_ops.run_gate` | `code/results/supp25`, `code/results/cie_supplement25_summary.json` |
-| Measured TubeBEND and RDDAC records (supplement) | `realdata/`, `code/rddac/`, `cie_measured_transfer.py` | `code/results/cie_measured_*` |
+| Delay × drift, audit frequency, heavy tails and abrupt shifts (protocol 25) | `code/gq_supplement25.py`, `code/gq_supplement25_summary.py`, `code/tables_supp25.py`; delay-aware update via `lag_update=True` in `twin_ops.run_gate` | `code/results/supp25`, `code/results/gq_supplement25_summary.json` |
+| Cost rescoring of the measured replays (protocol 26) | `code/gq_supplement26.py` | `code/results/supp26_summary.json` |
+| Common-drift Kalman and block-forgetting RLS context estimators (protocol 27) | `code/ctx_baselines.py`, `code/gq_supplement27.py`, `code/gq_supplement27_summary.py` | `code/results/supp27`, `code/results/supp27_summary.json` |
+| Measured TubeBEND and RDDAC records (supplement) | `realdata/`, `code/rddac/`, `gq_measured_transfer.py` | `code/results/gq_measured_*` |
 | Figures of the manuscript (`python figures_main.py F3`…`F9`; checks every plotted number against `code/tables_tex/`) | `code/figures_main.py`, `code/fig_logging.py` | `code/figs_main/` |
 | Further figures of the manuscript (`python figures_more.py F10`…`F14`; testbed, escalation headroom, DDACS, TubeBEND, RDDAC; each checked against the original generator) | `code/figures_more.py` | `code/figs_main/` |
-| Summaries, Holm adjustment, tables and figures | `code/cie_supplement*_summary.py`, `code/tables*.py`, `code/figures.py` | |
+| Summaries, Holm adjustment, tables and figures | `code/gq_supplement*_summary.py`, `code/tables*.py`, `code/figures.py` | |
 
 Every confirmatory study was fixed in a dated protocol file before its runs (`code/SUPPLEMENT_PROTOCOL_*.md`).
-All results, including unfavourable ones, are reported. `CIE_REPRODUCTION.md` describes the event-based replays.
+All results, including unfavourable ones, are reported. `REPRODUCTION.md` describes the event-based replays.
 
 ## Environment
 
