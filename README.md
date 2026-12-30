@@ -2,7 +2,7 @@
 
 Code, pre-specified study protocols and per-run outputs for the manuscript
 
-> *Kalman filtering of lot- and tool-dependent plant–model mismatch for conformally calibrated quality release under delayed metrology*
+> *From product genealogy to release decisions: lot- and tool-aware soft-sensor correction under delayed inspection*
 > (manuscript under review).
 
 | Part of the paper | Code | Outputs |
