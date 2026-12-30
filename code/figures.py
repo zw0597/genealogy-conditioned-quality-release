@@ -23,7 +23,7 @@ STYLE = {"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", 
          "legend.frameon": False, "legend.borderaxespad": 0.3, "legend.handletextpad": 0.5, "legend.columnspacing": 1.2,
          "savefig.dpi": 300, "pdf.fonttype": 42, "ps.fonttype": 42}
 plt.rcParams.update(STYLE)
-# style of the original submission, kept only to reproduce fig5 unchanged
+# house style, kept only to reproduce fig5 unchanged
 STYLE_V1 = {"font.family": "DejaVu Sans", "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
             "legend.fontsize": 7, "xtick.labelsize": 7, "ytick.labelsize": 7, "axes.linewidth": 0.6,
             "lines.linewidth": 1.4, "axes.spines.top": False, "axes.spines.right": False,
@@ -39,7 +39,7 @@ os.makedirs(OUT, exist_ok=True)
 
 
 def panel(ax, s):
-    """panel label of the original submission (fig5 only)"""
+    """panel label of an earlier draft (fig5 only)"""
     ax.text(-0.16, 1.04, s, transform=ax.transAxes, fontsize=9, fontweight="bold", va="bottom")
 
 

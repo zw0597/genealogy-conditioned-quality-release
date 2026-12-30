@@ -1,7 +1,7 @@
 # Supplementary protocol 25 (fixed 2026-12-30, before any run)
 
-Purpose: answer reviewer questions on (i) the delayed-measurement approximation of the filter update
-(Eq. 8 of the manuscript), (ii) the audit frequency needed to separate plant–HF mismatch from HF–RO bias,
+Purpose: examine (i) the delayed-measurement approximation of the filter update
+(Eq. 5 of the manuscript), (ii) the audit frequency needed to separate plant–HF mismatch from HF–RO bias,
 and (iii) robustness of the Gaussian filter to heavy-tailed residuals and abrupt shifts.
 
 All runs use the released spinning line (`data/line_base.pkl`), the mature surrogate (200 HF snapshots),
@@ -19,7 +19,7 @@ Driver: `gq_supplement25.py`; summary: `gq_supplement25_summary.py`; outputs `re
 * Delay D ∈ {10, 40, 100, 200} parts (40 is the default).
 * Arms:
   - `approx`: the published filter, which assimilates a delayed result into the current state
-    (Eq. 8; the random-walk prediction step is applied once per assimilated observation);
+    (the standard update, Eq. 5 of the manuscript; the random-walk prediction step is applied once per assimilated observation);
   - `lag`: delay-aware update. With n_lag the number of prediction steps between the release of the
     measured part and the assimilation of its result and Q_lag = n_lag·Q, the update uses
     S = χᵀ(P⁻ − Q_lag)χ + R, K = (P⁻ − Q_lag)χ / S, P ← P⁻ − K χᵀ(P⁻ − Q_lag),

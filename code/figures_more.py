@@ -433,7 +433,7 @@ def F12():
     axd.set_xlim(-0.6, 10.6); axd.set_ylim(0, 2.0)
     axd.set_yticks(np.arange(0, 1.76, 0.25))
     axd.set_xticks(x)
-    axd.set_xticklabels(["Static RO", "RO + ACI", "+ global\nfilter", "+ lot\nindicators", "+ physics-\ninformed", "Random",
+    axd.set_xticklabels(["Static RO", "RO + ACI", "+ global\nKF", "+ lot\nindicators", "+ physics-\ninformed", "Random",
                          "VoI (hold)", "VoI-R", "VoI,\n$b$ = 0.5", "VoI-R,\n$b$ = 0.5", "All (no cap)"])
     axd.tick_params(axis="x", which="both", bottom=False, top=False)
     axd.tick_params(axis="y", right=False)
@@ -557,7 +557,7 @@ def F13():
         if e_ > 0:
             a.text(xi, 0.011, "%.0f%%" % e_, ha="center", va="bottom", fontsize=7, bbox=NUMBOX, zorder=4)
     a.set_xlim(-0.6, 6.6); a.set_ylim(0, 0.62); a.set_yticks(np.arange(0, 0.51, 0.1))
-    a.set_xticks(x); a.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nfilter", "Random", "VoI\n(hold)", "All, no\ncap", "VoI-R"])
+    a.set_xticks(x); a.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nKF", "Random", "VoI\n(hold)", "All, no\ncap", "VoI-R"])
     a.tick_params(axis="x", which="both", bottom=False, top=False); a.tick_params(axis="y", right=False)
     a.set_ylabel("Expected cost per tube")
     a2 = a.twinx()
@@ -686,7 +686,7 @@ def F14():
         Cc.annotate("FA %d" % f_, (xi, c_ + s_), xytext=(0, 2.5), textcoords="offset points", ha="center", va="bottom", fontsize=7)
     Cc.set_xlim(-0.6, 7.6); Cc.set_ylim(0, 1.3); Cc.set_yticks(np.arange(0, 1.01, 0.2))
     Cc.set_xticks(x)
-    Cc.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nfilter", "+ order\neffects", "Random", "VoI\n(hold)", "VoI-R", "All\n(no cap)"])
+    Cc.set_xticklabels(["Static\nRO", "RO +\nACI", "+ global\nKF", "+ order\neffects", "Random", "VoI\n(hold)", "VoI-R", "All\n(no cap)"])
     Cc.tick_params(axis="x", which="both", bottom=False, top=False); Cc.tick_params(axis="y", right=False)
     Cc.set_ylabel("Expected cost per part")
     Ct = Cc.twinx()
